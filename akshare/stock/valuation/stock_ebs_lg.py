@@ -38,6 +38,9 @@ def stock_ebs_lg() -> pd.DataFrame:
             "peSpreadAverage": "股债利差均线",
         },
     )
+    # 上游可能不再返回 peSpreadAverage，兼容旧列缺失的场景
+    if "股债利差均线" not in temp_df.columns:
+        temp_df["股债利差均线"] = None
     temp_df = temp_df[
         [
             "日期",
