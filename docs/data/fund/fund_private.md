@@ -1,18 +1,19 @@
-## [AKShare](https://github.com/akfamily/akshare) 私募基金数据
+# 私募基金数据
 
-### 中国证券投资基金业协会
+## 中国证券投资基金业协会
 
-#### 会员信息
+### 会员信息
 
-##### 会员机构综合查询
+(fund_member_info_amac)=
+#### 会员机构综合查询
 
-接口: amac_member_info
+接口：fund_member_info_amac
 
-目标地址: https://gs.amac.org.cn/amac-infodisc/res/pof/member/index.html
+目标地址：https://gs.amac.org.cn/amac-infodisc/res/pof/member/index.html
 
-描述: 中国证券投资基金业协会-信息公示-会员信息-会员机构综合查询
+描述：中国证券投资基金业协会-信息公示-会员信息-会员机构综合查询
 
-限量: 单次返回当前时刻所有历史数据
+限量：单次返回当前时刻所有历史数据
 
 输入参数
 
@@ -24,21 +25,21 @@
 
 | 名称       | 类型     | 描述 |
 |----------|--------|----|
-| 机构（会员）名称 | object | -  |
-| 会员代表     | object | -  |
-| 会员类型     | object | -  |
-| 会员编号     | object | -  |
+| 机构（会员）名称 | str    | -  |
+| 会员代表     | str    | -  |
+| 会员类型     | str    | -  |
+| 会员编号     | str    | -  |
 | 入会时间     | object | -  |
-| 机构类型     | object | -  |
-| 是否星标     | object | -  |
+| 机构类型     | str    | -  |
+| 是否星标     | str    | -  |
 
 接口示例
 
 ```python
 import akshare as ak
 
-amac_member_info_df = ak.amac_member_info()
-print(amac_member_info_df)
+fund_member_info_amac_df = ak.fund_member_info_amac()
+print(fund_member_info_amac_df)
 ```
 
 数据示例
@@ -59,17 +60,18 @@ print(amac_member_info_df)
 [4863 rows x 7 columns]
 ```
 
-#### 从业人员信息
+### 从业人员信息
 
-##### 基金从业人员资格注册信息
+(fund_person_fund_org_list_amac)=
+#### 基金从业人员资格注册信息
 
-接口: amac_person_fund_org_list
+接口：fund_person_fund_org_list_amac
 
-目标地址: https://gs.amac.org.cn/amac-infodisc/res/pof/person/personOrgList.html
+目标地址：https://gs.amac.org.cn/amac-infodisc/res/pof/person/personOrgList.html
 
-描述: 中国证券投资基金业协会-信息公示-从业人员信息-基金从业人员资格注册信息
+描述：中国证券投资基金业协会-信息公示-从业人员信息-基金从业人员资格注册信息
 
-限量: 单次返回当前时刻所有历史数据
+限量：单次返回当前时刻所有历史数据
 
 输入参数
 
@@ -79,52 +81,55 @@ print(amac_member_info_df)
 
 输出参数
 
-| 名称       | 类型     | 描述  |
-|----------|--------|-----|
-| 序号       | int64  | -   |
-| 机构名称     | object | -   |
-| 员工人数     | object | -   |
-| 基金从业资格   | int64  | -   |
-| 基金销售业务资格 | int64  | -   |
-| 基金经理     | int64  | -   |
-| 投资经理     | int64  | -   |
+| 名称             | 类型  | 描述 |
+|------------------|-------|------|
+| 序号             | int64 | -    |
+| 机构名称         | str   | -    |
+| 机构类型         | str   | -    |
+| 员工人数         | int64 | -    |
+| 基金从业资格     | int64 | -    |
+| 基金销售业务资格 | int64 | -    |
+| 基金经理         | int64 | -    |
+| 投资经理         | int64 | -    |
 
 接口示例
 
 ```python
 import akshare as ak
 
-amac_person_fund_org_list_df = ak.amac_person_fund_org_list(symbol="公募基金管理公司")
-print(amac_person_fund_org_list_df)
+fund_person_fund_org_list_amac_df = ak.fund_person_fund_org_list_amac(symbol="公募基金管理公司")
+print(fund_person_fund_org_list_amac_df)
 ```
 
 数据示例
 
 ```
-    序号            机构名称      机构类型  员工人数  基金从业资格  基金销售业务资格  基金经理  投资经理
-0      1      安信基金管理有限责任公司  公募基金管理公司   234     233         0    19    33
-1      2        百嘉基金管理有限公司  公募基金管理公司    42      42         0     2     2
-2      3        宝盈基金管理有限公司  公募基金管理公司   180     176         0     8    16
-3      4  北京京管泰富基金管理有限责任公司  公募基金管理公司    47      47         0     3     2
-4      5       贝莱德基金管理有限公司  公募基金管理公司   100     100         0     3     8
+      序号              机构名称      机构类型  员工人数  基金从业资格  基金销售业务资格  基金经理  投资经理
+0      1        安联基金管理有限公司  公募基金管理公司    71      70         0     2     2
+1      2      安信基金管理有限责任公司  公募基金管理公司   249     245         0    40    15
+2      3        百嘉基金管理有限公司  公募基金管理公司    46      46         0     5     2
+3      4        宝盈基金管理有限公司  公募基金管理公司   184     180         0    24     6
+4      5  北京京管泰富基金管理有限责任公司  公募基金管理公司    51      51         0     4     4
 ..   ...               ...       ...   ...     ...       ...   ...   ...
-141  142      中信保诚基金管理有限公司  公募基金管理公司   210     207         0    11    26
-142  143      中信建投基金管理有限公司  公募基金管理公司   198     198         0     9    19
-143  144        中银基金管理有限公司  公募基金管理公司   407     407         0    15    45
-144  145    中邮创业基金管理股份有限公司  公募基金管理公司   207     207         0     6    21
-145  146        朱雀基金管理有限公司  公募基金管理公司    90      90         0     9     8
-[146 rows x 8 columns]
+145  146      中信建投基金管理有限公司  公募基金管理公司   196     196         0    26    11
+146  147        众盈基金管理有限公司  公募基金管理公司    33      33         0     3     2
+147  148        中银基金管理有限公司  公募基金管理公司   404     403         0    52    14
+148  149    中邮创业基金管理股份有限公司  公募基金管理公司   203     202         0    23     7
+149  150        朱雀基金管理有限公司  公募基金管理公司    72      72         0     7     5
+
+[150 rows x 8 columns]
 ```
 
-##### 债券投资交易相关人员公示
+(fund_person_bond_org_list_amac)=
+#### 债券投资交易相关人员公示
 
-接口: amac_person_bond_org_list
+接口：fund_person_bond_org_list_amac
 
-目标地址: https://gs.amac.org.cn/amac-infodisc/res/pof/person/personOrgList.html
+目标地址：https://gs.amac.org.cn/amac-infodisc/res/pof/person/personOrgList.html
 
-描述: 中国证券投资基金业协会-信息公示-从业人员信息-债券投资交易相关人员公示
+描述：中国证券投资基金业协会-信息公示-从业人员信息-债券投资交易相关人员公示
 
-限量: 单次返回当前时刻所有历史数据
+限量：单次返回当前时刻所有历史数据
 
 输入参数
 
@@ -137,17 +142,17 @@ print(amac_person_fund_org_list_df)
 | 名称   | 类型     | 描述  |
 |------|--------|-----|
 | 序号   | int64  | -   |
-| 机构类型 | object | -   |
-| 机构名称 | object | -   |
-| 公示网址 | object | -   |
+| 机构类型 | str    | -   |
+| 机构名称 | str    | -   |
+| 公示网址 | str    | -   |
 
 接口示例
 
 ```python
 import akshare as ak
 
-amac_person_bond_org_list_df = ak.amac_person_bond_org_list()
-print(amac_person_bond_org_list_df)
+fund_person_bond_org_list_amac_df = ak.fund_person_bond_org_list_amac()
+print(fund_person_bond_org_list_amac_df)
 ```
 
 数据示例
@@ -168,17 +173,18 @@ print(amac_person_bond_org_list_df)
 [307 rows x 4 columns]
 ```
 
-#### 私募基金管理人公示
+### 私募基金管理人公示
 
-##### 私募基金管理人综合查询
+(fund_manager_info_amac)=
+#### 私募基金管理人综合查询
 
-接口: amac_manager_info
+接口：fund_manager_info_amac
 
-目标地址: https://gs.amac.org.cn/amac-infodisc/res/pof/manager/index.html
+目标地址：https://gs.amac.org.cn/amac-infodisc/res/pof/manager/index.html
 
-描述: 中国证券投资基金业协会-信息公示-私募基金管理人公示-私募基金管理人综合查询
+描述：中国证券投资基金业协会-信息公示-私募基金管理人公示-私募基金管理人综合查询
 
-限量: 单次返回当前时刻所有历史数据
+限量：单次返回当前时刻所有历史数据
 
 输入参数
 
@@ -188,23 +194,23 @@ print(amac_person_bond_org_list_df)
 
 输出参数
 
-| 名称                    | 类型     | 描述 |
-|-----------------------|--------|----|
-| 私募基金管理人名称             | object | -  |
-| 法定代表人/执行事务合伙人(委派代表)姓名 | object | -  |
-| 机构类型                  | object | -  |
-| 注册地                   | object | -  |
-| 登记编号                  | object | -  |
-| 成立时间                  | object | -  |
-| 登记时间                  | object | -  |
+| 名称                                      | 类型   | 描述 |
+|-------------------------------------------|--------|------|
+| 私募基金管理人名称                        | str    | -    |
+| `法定代表人/执行事务合伙人(委派代表)姓名` | str    | -    |
+| 机构类型                                  | str    | -    |
+| 注册地                                    | str    | -    |
+| 登记编号                                  | str    | -    |
+| 成立时间                                  | object | -    |
+| 登记时间                                  | object | -    |
 
 接口示例
 
 ```python
 import akshare as ak
 
-amac_manager_info_df = ak.amac_manager_info()
-print(amac_manager_info_df)
+fund_manager_info_amac_df = ak.fund_manager_info_amac()
+print(fund_manager_info_amac_df)
 ```
 
 数据示例
@@ -225,15 +231,16 @@ print(amac_manager_info_df)
 [21092 rows x 7 columns]
 ```
 
-##### 私募基金管理人分类公示
+(fund_manager_classify_info_amac)=
+#### 私募基金管理人分类公示
 
-接口: amac_manager_classify_info
+接口：fund_manager_classify_info_amac
 
-目标地址: https://gs.amac.org.cn/amac-infodisc/res/pof/manager/managerList.html
+目标地址：https://gs.amac.org.cn/amac-infodisc/res/pof/manager/managerList.html
 
-描述: 中国证券投资基金业协会-信息公示-私募基金管理人公示-私募基金管理人分类公示
+描述：中国证券投资基金业协会-信息公示-私募基金管理人公示-私募基金管理人分类公示
 
-限量: 单次返回当前时刻所有历史数据
+限量：单次返回当前时刻所有历史数据
 
 输入参数
 
@@ -243,28 +250,28 @@ print(amac_manager_info_df)
 
 输出参数
 
-| 名称                    | 类型     | 描述  |
-|-----------------------|--------|-----|
-| 私募基金管理人名称             | object | -   |
-| 法定代表人/执行事务合伙人(委派代表)姓名 | object | -   |
-| 机构类型                  | object | -   |
-| 登记编号                  | object | -   |
-| 注册地                   | object | -   |
-| 办公地                   | object | -   |
-| 成立时间                  | object | -   |
-| 登记时间                  | object | -   |
-| 在管基金数量                | int64  | -   |
-| 会员类型                  | object | -   |
-| 是否有提示信息               | object | -   |
-| 是否有诚信信息               | object | -   |
+| 名称                                      | 类型   | 描述 |
+|-------------------------------------------|--------|------|
+| 私募基金管理人名称                        | str    | -    |
+| `法定代表人/执行事务合伙人(委派代表)姓名` | str    | -    |
+| 机构类型                                  | str    | -    |
+| 登记编号                                  | str    | -    |
+| 注册地                                    | str    | -    |
+| 办公地                                    | str    | -    |
+| 成立时间                                  | object | -    |
+| 登记时间                                  | object | -    |
+| 在管基金数量                              | int64  | -    |
+| 会员类型                                  | str    | -    |
+| 是否有提示信息                            | str    | -    |
+| 是否有诚信信息                            | str    | -    |
 
 接口示例
 
 ```python
 import akshare as ak
 
-amac_manager_classify_info_df = ak.amac_manager_classify_info()
-print(amac_manager_classify_info_df)
+fund_manager_classify_info_amac_df = ak.fund_manager_classify_info_amac()
+print(fund_manager_classify_info_amac_df)
 ```
 
 数据示例
@@ -285,15 +292,16 @@ print(amac_manager_classify_info_df)
 [21092 rows x 12 columns]
 ```
 
-##### 证券公司私募基金子公司管理人信息公示
+(fund_member_sub_info_amac)=
+#### 证券公司私募基金子公司管理人信息公示
 
-接口: amac_member_sub_info
+接口：fund_member_sub_info_amac
 
-目标地址: https://gs.amac.org.cn/amac-infodisc/res/pof/member/index.html?primaryInvestType=private
+目标地址：https://gs.amac.org.cn/amac-infodisc/res/pof/member/index.html?primaryInvestType=private
 
-描述: 中国证券投资基金业协会-信息公示-私募基金管理人公示-证券公司私募基金子公司管理人信息公示
+描述：中国证券投资基金业协会-信息公示-私募基金管理人公示-证券公司私募基金子公司管理人信息公示
 
-限量: 单次返回当前时刻所有历史数据
+限量：单次返回当前时刻所有历史数据
 
 输入参数
 
@@ -305,20 +313,20 @@ print(amac_manager_classify_info_df)
 
 | 名称       | 类型     | 描述 |
 |----------|--------|----|
-| 机构（会员）名称 | object | -  |
-| 会员代表     | object | -  |
-| 会员类型     | object | -  |
-| 会员编号     | object | -  |
+| 机构（会员）名称 | str    | -  |
+| 会员代表     | str    | -  |
+| 会员类型     | str    | -  |
+| 会员编号     | str    | -  |
 | 入会时间     | object | -  |
-| 公司类型     | object | -  |
+| 公司类型     | str    | -  |
 
 接口示例
 
 ```python
 import akshare as ak
 
-amac_member_sub_info_df = ak.amac_member_sub_info()
-print(amac_member_sub_info_df)
+fund_member_sub_info_amac_df = ak.fund_member_sub_info_amac()
+print(fund_member_sub_info_amac_df)
 ```
 
 数据示例
@@ -339,44 +347,45 @@ print(amac_member_sub_info_df)
 [4863 rows x 6 columns]
 ```
 
-#### 基金产品
+### 基金产品
 
-##### 私募基金管理人基金产品
+(fund_private_fund_info_amac)=
+#### 私募基金管理人基金产品
 
-接口: amac_fund_info
+接口：fund_private_fund_info_amac
 
-目标地址: https://gs.amac.org.cn/amac-infodisc/res/pof/fund/index.html
+目标地址：https://gs.amac.org.cn/amac-infodisc/res/pof/fund/index.html
 
-描述: 中国证券投资基金业协会-信息公示-基金产品公示-私募基金管理人基金产品
+描述：中国证券投资基金业协会-信息公示-基金产品公示-私募基金管理人基金产品
 
-限量: 单次返回指定页码之间的所有历史数据, 其中与每页 100 条的目标网站对应; 默认返回所有数据
+限量：单次返回指定页码之间的所有历史数据，其中与每页 100 条的目标网站对应；默认返回所有数据
 
 输入参数
 
 | 名称         | 类型  | 描述                    |
 |------------|-----|-----------------------|
-| start_page | str | start_page='1'; 开始页码  |
-| end_page   | str | end_page="2000"; 结束页码 |
+| start_page | str | start_page='1'；开始页码  |
+| end_page   | str | end_page="2000"；结束页码 |
 
 输出参数
 
 | 名称        | 类型     | 描述 |
 |-----------|--------|----|
-| 基金名称      | object | -  |
-| 私募基金管理人名称 | object | -  |
-| 私募基金管理人类型 | object | -  |
-| 运行状态      | object | -  |
+| 基金名称      | str    | -  |
+| 私募基金管理人名称 | str    | -  |
+| 私募基金管理人类型 | str    | -  |
+| 运行状态      | str    | -  |
 | 备案时间      | object | -  |
 | 建立时间      | object | -  |
-| 托管人名称     | object | -  |
+| 托管人名称     | str    | -  |
 
 接口示例
 
 ```python
 import akshare as ak
 
-amac_fund_info_df = ak.amac_fund_info(start_page="1", end_page='100')
-print(amac_fund_info_df)
+fund_private_fund_info_amac_df = ak.fund_private_fund_info_amac(start_page="1", end_page='100')
+print(fund_private_fund_info_amac_df)
 ```
 
 数据示例
@@ -397,15 +406,16 @@ print(amac_fund_info_df)
 [10000 rows x 7 columns]
 ```
 
-##### 证券公司集合资管产品公示
+(fund_securities_info_amac)=
+#### 证券公司集合资管产品公示
 
-接口: amac_securities_info
+接口：fund_securities_info_amac
 
-目标地址: https://gs.amac.org.cn/amac-infodisc/res/pof/securities/index.html
+目标地址：https://gs.amac.org.cn/amac-infodisc/res/pof/securities/index.html
 
-描述: 中国证券投资基金业协会-信息公示-基金产品公示-证券公司集合资管产品公示
+描述：中国证券投资基金业协会-信息公示-基金产品公示-证券公司集合资管产品公示
 
-限量: 单次返回当前时刻所有历史数据
+限量：单次返回当前时刻所有历史数据
 
 输入参数
 
@@ -417,24 +427,24 @@ print(amac_fund_info_df)
 
 | 名称    | 类型     | 描述 |
 |-------|--------|----|
-| 产品名称  | object | -  |
-| 产品编码  | object | -  |
-| 管理人名称 | object | -  |
-| 成立日期  | object | -  |
-| 到期时间  | object | -  |
-| 投资类型  | object | -  |
-| 是否分级  | object | -  |
-| 托管人名称 | object | -  |
-| 备案日期  | object | -  |
-| 运作状态  | object | -  |
+| 产品名称  | str    | -  |
+| 产品编码  | str    | -  |
+| 管理人名称 | str    | -  |
+| 成立日期  | str    | -  |
+| 到期时间  | str    | -  |
+| 投资类型  | str    | -  |
+| 是否分级  | str    | -  |
+| 托管人名称 | str    | -  |
+| 备案日期  | str    | -  |
+| 运作状态  | str    | -  |
 
 接口示例
 
 ```python
 import akshare as ak
 
-amac_securities_info_df = ak.amac_securities_info()
-print(amac_securities_info_df)
+fund_securities_info_amac_df = ak.fund_securities_info_amac()
+print(fund_securities_info_amac_df)
 ```
 
 数据示例
@@ -455,15 +465,16 @@ print(amac_securities_info_df)
 [20291 rows x 10 columns]
 ```
 
-##### 证券公司直投基金
+(fund_aoin_info_amac)=
+#### 证券公司直投基金
 
-接口: amac_aoin_info
+接口：fund_aoin_info_amac
 
-目标地址: https://gs.amac.org.cn/amac-infodisc/res/aoin/product/index.html
+目标地址：https://gs.amac.org.cn/amac-infodisc/res/aoin/product/index.html
 
-描述: 中国证券投资基金业协会-信息公示-基金产品公示-证券公司直投基金
+描述：中国证券投资基金业协会-信息公示-基金产品公示-证券公司直投基金
 
-限量: 单次返回当前时刻所有历史数据
+限量：单次返回当前时刻所有历史数据
 
 输入参数
 
@@ -475,10 +486,10 @@ print(amac_securities_info_df)
 
 | 名称    | 类型     | 描述 |
 |-------|--------|----|
-| 产品编码  | object | -  |
-| 产品名称  | object | -  |
-| 直投子公司 | object | -  |
-| 管理机构  | object | -  |
+| 产品编码  | str    | -  |
+| 产品名称  | str    | -  |
+| 直投子公司 | str    | -  |
+| 管理机构  | str    | -  |
 | 设立日期  | object | -  |
 
 接口示例
@@ -486,8 +497,8 @@ print(amac_securities_info_df)
 ```python
 import akshare as ak
 
-amac_aoin_info_df = ak.amac_aoin_info()
-print(amac_aoin_info_df)
+fund_aoin_info_amac_df = ak.fund_aoin_info_amac()
+print(fund_aoin_info_amac_df)
 ```
 
 数据示例
@@ -508,15 +519,16 @@ print(amac_aoin_info_df)
 [224 rows x 5 columns]
 ```
 
-##### 证券公司私募投资基金
+(fund_private_sub_fund_info_amac)=
+#### 证券公司私募投资基金
 
-接口: amac_fund_sub_info
+接口：fund_private_sub_fund_info_amac
 
-目标地址: https://gs.amac.org.cn/amac-infodisc/res/pof/subfund/index.html
+目标地址：https://gs.amac.org.cn/amac-infodisc/res/pof/subfund/index.html
 
-描述: 中国证券投资基金业协会-信息公示-基金产品公示-证券公司私募投资基金
+描述：中国证券投资基金业协会-信息公示-基金产品公示-证券公司私募投资基金
 
-限量: 单次返回当前时刻所有历史数据
+限量：单次返回当前时刻所有历史数据
 
 输入参数
 
@@ -528,10 +540,10 @@ print(amac_aoin_info_df)
 
 | 名称        | 类型     | 描述 |
 |-----------|--------|----|
-| 产品编码      | object | -  |
-| 产品名称      | object | -  |
-| 私募基金管理人名称 | object | -  |
-| 托管人名称     | object | -  |
+| 产品编码      | str    | -  |
+| 产品名称      | str    | -  |
+| 私募基金管理人名称 | str    | -  |
+| 托管人名称     | str    | -  |
 | 成立日期      | object | -  |
 | 备案日期      | object | -  |
 
@@ -540,8 +552,8 @@ print(amac_aoin_info_df)
 ```python
 import akshare as ak
 
-amac_fund_sub_info_df = ak.amac_fund_sub_info()
-print(amac_fund_sub_info_df)
+fund_private_sub_fund_info_amac_df = ak.fund_private_sub_fund_info_amac()
+print(fund_private_sub_fund_info_amac_df)
 ```
 
 数据示例
@@ -562,15 +574,16 @@ print(amac_fund_sub_info_df)
 [1692 rows x 6 columns]
 ```
 
-##### 基金公司及子公司集合资管产品公示
+(fund_account_info_amac)=
+#### 基金公司及子公司集合资管产品公示
 
-接口: amac_fund_account_info
+接口：fund_account_info_amac
 
-目标地址: https://gs.amac.org.cn/amac-infodisc/res/fund/account/index.html
+目标地址：https://gs.amac.org.cn/amac-infodisc/res/fund/account/index.html
 
-描述: 中国证券投资基金业协会-信息公示-基金产品公示-基金公司及子公司集合资管产品公示
+描述：中国证券投资基金业协会-信息公示-基金产品公示-基金公司及子公司集合资管产品公示
 
-限量: 单次返回当前时刻所有历史数据
+限量：单次返回当前时刻所有历史数据
 
 输入参数
 
@@ -583,17 +596,17 @@ print(amac_fund_sub_info_df)
 | 名称    | 类型     | 描述 |
 |-------|--------|----|
 | 成立日期  | object | -  |
-| 产品编码  | object | -  |
-| 产品名称  | object | -  |
-| 管理人名称 | object | -  |
+| 产品编码  | str    | -  |
+| 产品名称  | str    | -  |
+| 管理人名称 | str    | -  |
 
 接口示例
 
 ```python
 import akshare as ak
 
-amac_fund_account_info_df = ak.amac_fund_account_info()
-print(amac_fund_account_info_df)
+fund_account_info_amac_df = ak.fund_account_info_amac()
+print(fund_account_info_amac_df)
 ```
 
 数据示例
@@ -614,15 +627,16 @@ print(amac_fund_account_info_df)
 [38249 rows x 4 columns]
 ```
 
-##### 资产支持专项计划
+(fund_abs_amac)=
+#### 资产支持专项计划
 
-接口: amac_fund_abs
+接口：fund_abs_amac
 
-目标地址: https://gs.amac.org.cn/amac-infodisc/res/fund/abs/index.html
+目标地址：https://gs.amac.org.cn/amac-infodisc/res/fund/abs/index.html
 
-描述: 中国证券投资基金业协会-信息公示-产品公示-资产支持专项计划
+描述：中国证券投资基金业协会-信息公示-产品公示-资产支持专项计划
 
-限量: 单次返回当前时刻所有历史数据
+限量：单次返回当前时刻所有历史数据
 
 输入参数
 
@@ -635,10 +649,10 @@ print(amac_fund_account_info_df)
 | 名称     | 类型     | 描述 |
 |--------|--------|----|
 | 编号     | int64  | -  |
-| 备案编号   | object | -  |
-| 专项计划全称 | object | -  |
-| 管理人    | object | -  |
-| 托管人    | object | -  |
+| 备案编号   | str    | -  |
+| 专项计划全称 | str    | -  |
+| 管理人    | str    | -  |
+| 托管人    | str    | -  |
 | 成立日期   | object | -  |
 | 预期到期时间 | object | -  |
 | 备案通过时间 | object | -  |
@@ -648,8 +662,8 @@ print(amac_fund_account_info_df)
 ```python
 import akshare as ak
 
-amac_fund_abs_df = ak.amac_fund_abs()
-print(amac_fund_abs_df)
+fund_abs_amac_df = ak.fund_abs_amac()
+print(fund_abs_amac_df)
 ```
 
 数据示例
@@ -670,15 +684,16 @@ print(amac_fund_abs_df)
 [8340 rows x 8 columns]
 ```
 
-##### 期货公司集合资管产品公示
+(fund_futures_info_amac)=
+#### 期货公司集合资管产品公示
 
-接口: amac_futures_info
+接口：fund_futures_info_amac
 
-目标地址: https://gs.amac.org.cn/amac-infodisc/res/pof/futures/index.html
+目标地址：https://gs.amac.org.cn/amac-infodisc/res/pof/futures/index.html
 
-描述: 中国证券投资基金业协会-信息公示-基金产品公示-期货公司集合资管产品公示
+描述：中国证券投资基金业协会-信息公示-基金产品公示-期货公司集合资管产品公示
 
-限量: 单次返回当前时刻所有历史数据
+限量：单次返回当前时刻所有历史数据
 
 输入参数
 
@@ -690,24 +705,24 @@ print(amac_fund_abs_df)
 
 | 名称    | 类型     | 描述 |
 |-------|--------|----|
-| 产品名称  | object | -  |
-| 产品编码  | object | -  |
-| 管理人名称 | object | -  |
-| 托管人名称 | object | -  |
-| 成立日期  | object | -  |
-| 投资类型  | object | -  |
-| 是否分级  | object | -  |
-| 备案日期  | object | -  |
-| 到期日   | object | -  |
-| 运作状态  | object | -  |
+| 产品名称  | str    | -  |
+| 产品编码  | str    | -  |
+| 管理人名称 | str    | -  |
+| 托管人名称 | str    | -  |
+| 成立日期  | str    | -  |
+| 投资类型  | str    | -  |
+| 是否分级  | str    | -  |
+| 备案日期  | str    | -  |
+| 到期日   | str    | -  |
+| 运作状态  | str    | -  |
 
 接口示例
 
 ```python
 import akshare as ak
 
-amac_futures_info_df = ak.amac_futures_info()
-print(amac_futures_info_df)
+fund_futures_info_amac_df = ak.fund_futures_info_amac()
+print(fund_futures_info_amac_df)
 ```
 
 数据示例
@@ -728,17 +743,18 @@ print(amac_futures_info_df)
 [9648 rows x 10 columns]
 ```
 
-#### 诚信信息
+### 诚信信息
 
-##### 已注销私募基金管理人名单
+(fund_manager_cancelled_info_amac)=
+#### 已注销私募基金管理人名单
 
-接口: amac_manager_cancelled_info
+接口：fund_manager_cancelled_info_amac
 
-目标地址: https://gs.amac.org.cn/amac-infodisc/res/cancelled/manager/index.html
+目标地址：https://gs.amac.org.cn/amac-infodisc/res/cancelled/manager/index.html
 
-描述: 中国证券投资基金业协会-信息公示-诚信信息-已注销私募基金管理人名单
+描述：中国证券投资基金业协会-信息公示-诚信信息-已注销私募基金管理人名单
 
-限量: 单次返回当前时刻所有历史数据
+限量：单次返回当前时刻所有历史数据
 
 输入参数
 
@@ -750,19 +766,19 @@ print(amac_futures_info_df)
 
 | 名称       | 类型     | 描述 |
 |----------|--------|----|
-| 管理人名称    | object | -  |
-| 统一社会信用代码 | object | -  |
+| 管理人名称    | str    | -  |
+| 统一社会信用代码 | str    | -  |
 | 登记时间     | object | -  |
 | 注销时间     | object | -  |
-| 注销类型     | object | -  |
+| 注销类型     | int64  | -  |
 
 接口示例
 
 ```python
 import akshare as ak
 
-amac_manager_cancelled_info_df = ak.amac_manager_cancelled_info()
-print(amac_manager_cancelled_info_df)
+fund_manager_cancelled_info_amac_df = ak.fund_manager_cancelled_info_amac()
+print(fund_manager_cancelled_info_amac_df)
 ```
 
 数据示例

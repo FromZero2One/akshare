@@ -321,7 +321,7 @@ INDEX_MAPPING: dict[str, str] = {
     "乡村振兴债券综合指数": "cec6a61bd8827e306fcba8f195a4903f",
 }
 
-INDICATOR_MAPPING =  {
+INDICATOR_MAPPING = {
     "全价": "QJZS",
     "净价": "JJZS",
     "财富": "CFZS",
@@ -373,7 +373,7 @@ zh_sina_bond_hs_cov_payload = {
 }
 
 # bond-sina
-zh_sina_bond_hs_url = "http://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeData"
+zh_sina_bond_hs_url = "http://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeDataSimple"
 zh_sina_bond_hs_count_url = "http://vip.stock.finance.sina.com.cn/quotes_service/api/json_v2.php/Market_Center.getHQNodeStockCountSimple"
 zh_sina_bond_hs_hist_url = (
     "https://finance.sina.com.cn/realstock/company/{}/hisdata/klc_kl.js?d={}"

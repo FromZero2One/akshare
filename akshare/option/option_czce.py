@@ -31,10 +31,11 @@ import warnings
 from io import StringIO
 
 import pandas as pd
-import requests
+
+from akshare.utils import http
 
 
-def option_hist_yearly_czce(symbol: str = "SR", year: str = "2021") -> pd.DataFrame:
+def option_hist_yearly_czce(symbol: str = "SR", year: str = "2025") -> pd.DataFrame:
     """
     郑州商品交易所-交易数据-历史行情下载-期权历史行情下载
     http://www.czce.com.cn/cn/jysj/lshqxz/H770319index_1.htm
@@ -42,7 +43,7 @@ def option_hist_yearly_czce(symbol: str = "SR", year: str = "2021") -> pd.DataFr
     "动力煤": "ZC", "菜籽油": "OI", "花生": "PK", "对二甲苯": "PX", "烧碱": "SH", "纯碱": "SA", "短纤": "PF",
     "锰硅": "SM", "硅铁": "SF", "尿素": "UR", "苹果": "AP", "红枣": "CJ", "玻璃": "FG", "瓶片": "PR"}
     :type symbol: str
-    :param year: 需要获取数据的年份, 注意品种的上市时间
+    :param year: 需要获取数据的年份，注意品种的上市时间
     :type year: str
     :return: 指定年份的日频期权数据
     :rtype: pandas.DataFrame
@@ -72,8 +73,13 @@ def option_hist_yearly_czce(symbol: str = "SR", year: str = "2021") -> pd.DataFr
         warnings.warn(f"{year} year, symbol {symbol} is not on trade")
         return pd.DataFrame()
     url = f"http://www.czce.com.cn/cn/DFSStaticFiles/Option/{year}/OptionDataAllHistory/{symbol}OPTIONS{year}.txt"
-    r = requests.get(url)
+    r = http.get(url)
     option_df = pd.read_table(StringIO(r.text), skiprows=1, sep="|", low_memory=False)
+    # 上游是定宽文本：表头和单元格都用空格补齐，读进来要去掉
+    option_df.columns = option_df.columns.str.strip()
+    for column in option_df.columns:
+        if not pd.api.types.is_numeric_dtype(option_df[column]):
+            option_df[column] = option_df[column].str.strip()
     return option_df
 
 

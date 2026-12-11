@@ -1,10 +1,10 @@
-## [AKShare](https://github.com/akfamily/akshare) 期权数据
+# 期权数据
 
-### 期权基础信息
+## 期权基础信息
 
 主要提供股指期权、ETF 期权和商品期货期权相关的数据
 
-#### 期权交易所
+### 期权交易所
 
 此表包括目前所有具有期权品种的交易所
 
@@ -19,9 +19,9 @@
 | [上海证券交易所](https://www.sse.com.cn)    | SSE   | https://www.sse.com.cn  |
 | [深圳证券交易所](https://www.szse.cn)       | SZSE  | https://www.szse.cn     |
 
-#### 期权交易时间
+### 期权交易时间
 
-##### 商品期权
+#### 商品期权
 
 | 交易所        | 交易所代码 | 品种名称    | 品种代码 | 集合竞价                     | 日盘时间                                  | 夜盘时间        |
 |------------|-------|---------|------|--------------------------|---------------------------------------|-------------|
@@ -78,9 +78,9 @@
 | 广州期货交易所    | GFEX  | 碳酸锂期权   | LC-O | 08:55-09:00              | 09:00-10:15, 10:30-11:30, 13:30-15:00 | -           |
 | 广州期货交易所    | GFEX  | 多晶硅期权   | PS-O | 08:55-09:00              | 09:00-10:15, 10:30-11:30, 13:30-15:00 | -           |
 
-*郑州商品交易所：夜盘品种不参加竞价，夜盘未成交的申报单可在 8：55-8：59 分撤单*
+*郑州商品交易所：夜盘品种不参加竞价，夜盘未成交的申报单可在 8: 55-8: 59 分撤单*
 
-##### 股指期权
+#### 股指期权
 
 | 交易所       | 交易所代码 | 品种名称       | 品种代码 | 集合竞价                     | 交易时间                     | 夜盘时间 |
 |-----------|-------|------------|------|--------------------------|--------------------------|------|
@@ -88,7 +88,7 @@
 | 中国金融期货交易所 | CFFEX | 上证50股指期权   | HO   | 09:25-09:30, 14:57-15:00 | 09:30-11:30, 13:00-14:57 | -    |
 | 中国金融期货交易所 | CFFEX | 中证1000股指期权 | MO   | 09:25-09:30, 14:57-15:00 | 09:30-11:30, 13:00-14:57 | -    |
 
-##### ETF期权
+#### ETF期权
 
 | 交易所     | 交易所代码 | 品种名称           | 品种代码   | 集合竞价                     | 交易时间                     | 夜盘时间 |
 |---------|-------|----------------|--------|--------------------------|--------------------------|------|
@@ -102,11 +102,11 @@
 | 深圳证券交易所 | SZSE  | 易方达创业板ETF期权    | 159915 | 09:15-09:25, 14:57-15:00 | 09:30-11:30, 13:00-14:57 | -    |
 | 深圳证券交易所 | SZSE  | 易方达深证100ETF    | 159901 | 09:15-09:25, 14:57-15:00 | 09:30-11:30, 13:00-14:57 | -    |
 
-#### 期权上市时间
+### 期权上市时间
 
-##### 金融期权
+#### 金融期权
 
-###### 中国金融期货交易所
+##### 中国金融期货交易所
 
 | 名称             | 类型    | 交易所       | 上市时间       |
 |----------------|-------|-----------|------------|
@@ -114,7 +114,7 @@
 | 中证1000股指期权     | 股指期权  | 中国金融期货交易所 | 2022-07-22 |
 | 上证50股指期权       | 股指期权  | 中国金融期货交易所 | 2022-12-19 |
 
-###### 上海证券交易所
+##### 上海证券交易所
 
 | 名称             | 类型    | 交易所       | 上市时间       |
 |----------------|-------|-----------|------------|
@@ -124,7 +124,7 @@
 | 华夏科创50ETF期权    | ETF期权 | 上海证券交易所   | 2023-06-05 |
 | 易方达科创50ETF期权   | ETF期权 | 上海证券交易所   | 2023-06-05 |
 
-###### 深圳证券交易所
+##### 深圳证券交易所
 
 | 名称             | 类型    | 交易所       | 上市时间       |
 |----------------|-------|-----------|------------|
@@ -133,9 +133,9 @@
 | 易方达创业板ETF期权    | ETF期权 | 深圳证券交易所   | 2022-09-19 |
 | 易方达深证100ETF    | ETF期权 | 深圳证券交易所   | 2022-12-12 |
 
-##### 商品期权
+#### 商品期权
 
-###### 上海期货交易所
+##### 上海期货交易所
 
 | 交易所     | 对应名称   | 上市时间       |
 |---------|--------|------------|
@@ -153,7 +153,7 @@
 | 上海期货交易所 | 锡期权    | 2024-09-02 |
 | 上海期货交易所 | 氧化铝期权  | 2024-09-02 |
 
-###### 大连商品交易所
+##### 大连商品交易所
 
 | 交易所     | 对应名称    | 上市时间       |
 |---------|---------|------------|
@@ -175,7 +175,7 @@
 | 大连商品交易所 | 生猪期权    | 2024-08-23 |
 | 大连商品交易所 | 原木期权    | 2024-11-19 |
 
-###### 郑州商品交易所
+##### 郑州商品交易所
 
 | 交易所     | 品种名称  | 行权方式 | 上市时间       |
 |---------|-------|------|------------|
@@ -199,7 +199,7 @@
 | 郑州商品交易所 | 玻璃期权  | 美式   | 2024-06-21 |
 | 郑州商品交易所 | 瓶片期权  | 美式   | 2024-12-27 |
 
-###### 广州期货交易所
+##### 广州期货交易所
 
 | 交易所     | 品种名称  | 行权方式 | 上市时间       |
 |---------|-------|------|------------|
@@ -207,15 +207,16 @@
 | 广州期货交易所 | 碳酸锂期权 | 美式   | 2023-07-24 |
 | 广州期货交易所 | 多晶硅期权 | 美式   | 2024-12-26 |
 
-### 期权合约信息
+(option_contract_info_ctp)=
+## 期权合约信息
 
-接口: option_contract_info_ctp
+接口：option_contract_info_ctp
 
-目标地址: http://openctp.cn/instruments.html
+目标地址：http://openctp.cn/instruments.html
 
-描述: openctp 期权合约信息
+描述：openctp 期权合约信息
 
-限量: 单次返回所有数据
+限量：单次返回所有数据
 
 输入参数
 
@@ -225,35 +226,37 @@
 
 输出参数
 
-| 名称      | 类型      | 描述 |
-|---------|---------|----|
-| 交易所ID   | object  | -  |
-| 合约ID    | object  | -  |
-| 合约名称    | object  | -  |
-| 商品类别    | object  | -  |
-| 品种ID    | object  | -  |
-| 合约乘数    | int64   | -  |
-| 最小变动价位  | float64 | -  |
-| 做多保证金率  | float64 | -  |
-| 做空保证金率  | float64 | -  |
-| 做多保证金/手 | float64 | -  |
-| 做空保证金/手 | float64 | -  |
-| 开仓手续费率  | float64 | -  |
-| 开仓手续费/手 | float64 | -  |
-| 平仓手续费率  | float64 | -  |
-| 平仓手续费/手 | float64 | -  |
-| 平今手续费率  | float64 | -  |
-| 平今手续费/手 | float64 | -  |
-| 交割年份    | int64   | -  |
-| 交割月份    | int64   | -  |
-| 上市日期    | object  | -  |
-| 最后交易日   | object  | -  |
-| 交割日     | object  | -  |
-| 标的合约ID  | object  | -  |
-| 标的合约乘数  | int64   | -  |
-| 期权类型    | object  | -  |
-| 行权价     | float64 | -  |
-| 合约状态    | object  | -  |
+| 名称                | 类型    | 描述 |
+|---------------------|---------|------|
+| 交易所ID            | str     | -    |
+| 合约ID              | str     | -    |
+| 合约名称            | str     | -    |
+| 商品类别            | str     | -    |
+| 品种ID              | str     | -    |
+| 合约乘数            | int64   | -    |
+| 最小变动价位        | float64 | -    |
+| MinLimitOrderVolume | int64   | -    |
+| MaxLimitOrderVolume | int64   | -    |
+| 做多保证金率        | float64 | -    |
+| 做空保证金率        | float64 | -    |
+| 做多保证金/手       | float64 | -    |
+| 做空保证金/手       | float64 | -    |
+| 开仓手续费率        | float64 | -    |
+| 开仓手续费/手       | float64 | -    |
+| 平仓手续费率        | float64 | -    |
+| 平仓手续费/手       | float64 | -    |
+| 平今手续费率        | float64 | -    |
+| 平今手续费/手       | float64 | -    |
+| 交割年份            | int64   | -    |
+| 交割月份            | int64   | -    |
+| 上市日期            | str     | -    |
+| 最后交易日          | str     | -    |
+| 交割日              | str     | -    |
+| 标的合约ID          | str     | -    |
+| 标的合约乘数        | int64   | -    |
+| 期权类型            | str     | -    |
+| 行权价              | float64 | -    |
+| 合约状态            | str     | -    |
 
 接口示例
 
@@ -282,41 +285,40 @@ print(option_contract_info_ctp_df)
 [18746 rows x 27 columns]
 ```
 
-### 金融期权-三大交易所
+## 金融期权-三大交易所
 
-#### 行情数据
+(option_finance_board)=
+### 行情数据
 
-接口: option_finance_board
+接口：option_finance_board
 
-目标地址:
+目标地址：http://www.sse.com.cn/assortment/options/price/
 
-1. http://www.sse.com.cn/assortment/options/price/
-2. http://www.szse.cn/market/derivative/derivative_list/index.html
-3. http://www.cffex.com.cn/hs300gzqq/
-4. http://www.cffex.com.cn/zz1000gzqq/
+1. <http://www.sse.com.cn/assortment/options/price/>
+2. <http://www.szse.cn/market/derivative/derivative_list/index.html>
+3. <http://www.cffex.com.cn/hs300gzqq/>
+4. <http://www.cffex.com.cn/zz1000gzqq/>
 
-描述: 上海证券交易所、深圳证券交易所、中国金融期货交易所的金融期权行情数据
+描述：上海证券交易所、深圳证券交易所、中国金融期货交易所的金融期权行情数据
 
-限量: 单次返回当前交易日指定合约期权行情数据
+限量：单次返回当前交易日指定合约期权行情数据
 
-P.S. 可以通过调用 ak.option_finance_sse_underlying(symbol="华夏上证50ETF期权") 来获取上海证券交易所
+P.S. 可以通过调用 ak.option_finance_underlying_sse(symbol="华夏上证50ETF期权") 来获取上海证券交易所
 金融期权标的物当日行情数据
 
 输入参数
 
 | 名称        | 类型  | 描述                                                |
 |-----------|-----|---------------------------------------------------|
-| symbol    | str | symbol="华泰柏瑞沪深300ETF期权"; 合约名称: **期权基础信息-金融期权**    |
-| end_month | str | end_month="2306"; 合约到期月份: 2023 年 6 月, 只能获取近期合约的数据 |
+| symbol    | str | symbol="华泰柏瑞沪深300ETF期权"；合约名称：**期权基础信息-金融期权**    |
+| end_month | str | end_month="2306"；合约到期月份：2023 年 6 月，只能获取近期合约的数据 |
 
 输出参数
 
-华夏上证 50ETF 期权
-
 | 名称     | 类型      | 描述       |
 |--------|---------|----------|
-| 日期     | object  | 日期时间     |
-| 合约交易代码 | object  |          |
+| 日期     | str     | 日期时间     |
+| 合约交易代码 | str     |          |
 | 当前价    | float64 |          |
 | 涨跌幅    | float64 |          |
 | 前结价    | float64 |          |
@@ -576,8 +578,8 @@ print(option_finance_board_df)
 | 合约简称  | object  | -        |
 | 标的名称  | object  | -        |
 | 类型    | float64 | -        |
-| 行权价   | float64 | 注意单位: 元  |
-| 合约单位  | float64 | 注意单位:  份 |
+| 行权价   | float64 | 注意单位：元  |
+| 合约单位  | float64 | 注意单位：份 |
 | 期权行权日 | object  | -        |
 | 行权交收日 | object  | -        |
 
@@ -852,73 +854,123 @@ print(option_finance_board_df)
 49  HO2306-P-3200        58       0  ...        1   684.0        1
 ```
 
-#### 风险指标-上海证券交易所
+(option_finance_underlying_sse)=
+### 金融期权标的行情
 
-接口: option_risk_indicator_sse
+接口：option_finance_underlying_sse
 
-目标地址: http://www.sse.com.cn/assortment/options/risk/
+目标地址：http://www.sse.com.cn/assortment/options/price/
 
-描述: 上海证券交易所-产品-股票期权-期权风险指标数据
+描述：上海证券交易所-股票期权标的的当日行情
 
-限量: 单次返回指定 date 的数据
+限量：单次返回指定期权标的的当日行情
 
 输入参数
 
-| 名称   | 类型  | 描述                                  |
-|------|-----|-------------------------------------|
-| date | str | date="20240626"; 交易日; 从 20150209 开始 |
+| 名称     | 类型  | 描述                                                                                                              |
+|--------|-----|-----------------------------------------------------------------------------------------------------------------|
+| symbol | str | symbol="华夏科创50ETF期权"；choice of {"华夏上证50ETF期权", "华泰柏瑞沪深300ETF期权", "南方中证500ETF期权", "华夏科创50ETF期权", "易方达科创50ETF期权"} |
 
 输出参数
 
-| 名称              | 类型      | 描述  |
-|-----------------|---------|-----|
-| TRADE_DATE      | object  | -   |
-| SECURITY_ID     | object  | -   |
-| CONTRACT_ID     | object  | -   |
-| CONTRACT_SYMBOL | object  | -   |
-| DELTA_VALUE     | float64 | -   |
-| THETA_VALUE     | float64 | -   |
-| GAMMA_VALUE     | float64 | -   |
-| VEGA_VALUE      | float64 | -   |
-| RHO_VALUE       | float64 | -   |
-| IMPLC_VOLATLTY  | float64 | -   |
+| 名称     | 类型             | 描述 |
+|--------|----------------|----|
+| 代码     | str            | -  |
+| 名称     | str            | -  |
+| 当前价    | float64        | -  |
+| 涨跌     | float64        | -  |
+| 涨跌幅    | float64        | -  |
+| 振幅     | float64        | -  |
+| `成交量(份)` | int64          | -  |
+| `成交额(元)` | int64          | -  |
+| 更新日期   | datetime64[us] | -  |
 
 接口示例
 
 ```python
 import akshare as ak
 
-option_risk_indicator_sse_df = ak.option_risk_indicator_sse(date="20240626")
+option_finance_underlying_sse_df = ak.option_finance_underlying_sse(symbol="华夏科创50ETF期权")
+print(option_finance_underlying_sse_df)
+```
+
+数据示例
+
+```
+       代码    名称    当前价  ...      成交量(份)       成交额(元)                更新日期
+0  588000  科创50  1.354  ...  8274682139  11387523250 2026-11-13 16:29:01
+[1 rows x 9 columns]
+```
+
+(option_risk_indicator_sse)=
+### 风险指标-上海证券交易所
+
+接口：option_risk_indicator_sse
+
+目标地址：http://www.sse.com.cn/assortment/options/risk/
+
+描述：上海证券交易所-产品-股票期权-期权风险指标数据
+
+限量：单次返回指定 date 的数据
+
+输入参数
+
+| 名称   | 类型  | 描述                                  |
+|------|-----|-------------------------------------|
+| date | str | date="20240626"；交易日；从 20150209 开始 |
+
+输出参数
+
+| 名称     | 类型      | 描述 |
+|--------|---------|----|
+| 交易日期   | object  | -  |
+| 合约编码   | str     | -  |
+| 合约交易代码 | str     | -  |
+| 合约简称   | str     | -  |
+| Delta  | float64 | -  |
+| Theta  | float64 | -  |
+| Gamma  | float64 | -  |
+| Vega   | float64 | -  |
+| Rho    | float64 | -  |
+| 隐含波动率  | float64 | -  |
+
+接口示例
+
+```python
+import akshare as ak
+
+option_risk_indicator_sse_df = ak.option_risk_indicator_sse(date="20261113")
 print(option_risk_indicator_sse_df)
 ```
 
 数据示例
 
 ```
-     TRADE_DATE SECURITY_ID  ... RHO_VALUE IMPLC_VOLATLTY
-0    2024-06-26    10007437  ...     0.163          0.182
-1    2024-06-26    10007425  ...     0.164          0.149
-2    2024-06-26    10007333  ...     0.152          0.141
-3    2024-06-26    10007334  ...     0.128          0.131
-4    2024-06-26    10007335  ...     0.089          0.129
-..          ...         ...  ...       ...            ...
-391  2024-06-26    10007225  ...    -0.253          0.279
-392  2024-06-26    10007226  ...    -0.308          0.306
-393  2024-06-26    10007227  ...    -0.353          0.336
-394  2024-06-26    10007228  ...    -0.392          0.367
-395  2024-06-26    10007238  ...    -0.426          0.401
-[396 rows x 10 columns]
+           交易日期      合约编码             合约交易代码  ...   Vega    Rho  隐含波动率
+0    2026-11-13  10012637  510050C2611M02650  ...  0.000  0.087  0.000
+1    2026-11-13  10012537  510050C2611M02700  ...  0.000  0.089  0.000
+2    2026-11-13  10012527  510050C2611M02750  ...  0.000  0.090  0.000
+3    2026-11-13  10012437  510050C2611M02800  ...  0.000  0.092  0.000
+4    2026-11-13  10012438  510050C2611M02850  ...  0.081  0.086  0.058
+..          ...       ...                ...  ...    ...    ...    ...
+703  2026-11-13  10012785  588080P2706M01350  ...  0.403 -0.474  0.492
+704  2026-11-13  10012786  588080P2706M01400  ...  0.407 -0.522  0.495
+705  2026-11-13  10012787  588080P2706M01450  ...  0.408 -0.570  0.499
+706  2026-11-13  10012788  588080P2706M01500  ...  0.406 -0.617  0.500
+707  2026-11-13  10012842  588080P2706M01550  ...  0.402 -0.664  0.505
+[708 rows x 10 columns]
 ```
 
-#### 当日合约-上海证券交易所
+(option_current_day_sse)=
+### 当日合约-上海证券交易所
 
-接口: option_current_day_sse
+接口：option_current_day_sse
 
-目标地址: https://www.sse.com.cn/assortment/options/disclo/preinfo/
+目标地址：https://www.sse.com.cn/assortment/options/disclo/preinfo/
 
-描述: 上海证券交易所-产品-股票期权-信息披露-当日合约
+描述：上海证券交易所-产品-股票期权-信息披露-当日合约
 
-限量: 单次返回所有数据
+限量：单次返回所有数据
 
 输入参数
 
@@ -930,17 +982,17 @@ print(option_risk_indicator_sse_df)
 
 | 名称       | 类型     | 描述 |
 |----------|--------|----|
-| 合约编码     | object | -  |
-| 合约交易代码   | object | -  |
-| 合约简称     | object | -  |
-| 标的券名称及代码 | object | -  |
-| 类型       | object | -  |
-| 行权价      | object | -  |
-| 合约单位     | object | -  |
-| 期权行权日    | object | -  |
-| 行权交收日    | object | -  |
-| 到期日      | object | -  |
-| 开始日期     | object | -  |
+| 合约编码     | str    | -  |
+| 合约交易代码   | str    | -  |
+| 合约简称     | str    | -  |
+| 标的券名称及代码 | str    | -  |
+| 类型       | str    | -  |
+| 行权价      | str    | -  |
+| 合约单位     | str    | -  |
+| 期权行权日    | str    | -  |
+| 行权交收日    | str    | -  |
+| 到期日      | str    | -  |
+| 开始日期     | str    | -  |
 
 接口示例
 
@@ -969,15 +1021,16 @@ print(option_current_day_sse_df)
 [644 rows x 11 columns]
 ```
 
-#### 当日合约-深圳证券交易所
+(option_current_day_szse)=
+### 当日合约-深圳证券交易所
 
-接口: option_current_day_szse
+接口：option_current_day_szse
 
-目标地址: https://www.sse.org.cn/option/quotation/contract/daycontract/index.html
+目标地址：https://www.sse.org.cn/option/quotation/contract/daycontract/index.html
 
-描述: 深圳证券交易所-期权子网-行情数据-当日合约
+描述：深圳证券交易所-期权子网-行情数据-当日合约
 
-限量: 单次返回所有数据
+限量：单次返回所有数据
 
 输入参数
 
@@ -987,37 +1040,37 @@ print(option_current_day_sse_df)
 
 输出参数
 
-| 名称           | 类型      | 描述 |
-|--------------|---------|----|
-| 序号           | int64   | -  |
-| 合约编码         | int64   | -  |
-| 合约代码         | object  | -  |
-| 合约简称         | object  | -  |
-| 标的证券简称(代码)   | object  | -  |
-| 合约类型         | object  | -  |
-| 行权价          | float64 | -  |
-| 合约单位         | int64   | -  |
-| 最后交易日        | object  | -  |
-| 行权日          | object  | -  |
-| 到期日          | object  | -  |
-| 交收日          | object  | -  |
-| 新挂           | object  | -  |
-| 涨停价格         | float64 | -  |
-| 跌停价格         | float64 | -  |
-| 前结算价         | float64 | -  |
-| 合约调整         | object  | -  |
-| 停牌           | object  | -  |
-| 合约总持仓        | float64 | -  |
-| 挂牌原因         | object  | -  |
-| 原合约代码        | object  | -  |
-| 原合约简称        | object  | -  |
-| 原行权价格        | float64 | -  |
-| 原合约单位        | int64   | -  |
-| 合约到期剩余交易天数   | int64   | -  |
-| 合约到期剩余自然天数   | int64   | -  |
-| 下次合约调整剩余交易天数 | int64   | -  |
-| 下次合约调整剩余自然天数 | int64   | -  |
-| 交易日期         | object  | -  |
+| 名称                     | 类型    | 描述 |
+|--------------------------|---------|------|
+| 序号                     | int64   | -    |
+| 合约编码                 | int64   | -    |
+| 合约代码                 | str     | -    |
+| 合约简称                 | str     | -    |
+| `标的证券简称(代码)`     | str     | -    |
+| 合约类型                 | str     | -    |
+| 行权价                   | float64 | -    |
+| 合约单位                 | int64   | -    |
+| 最后交易日               | object  | -    |
+| 行权日                   | object  | -    |
+| 到期日                   | object  | -    |
+| 交收日                   | object  | -    |
+| 新挂                     | str     | -    |
+| 涨停价格                 | float64 | -    |
+| 跌停价格                 | float64 | -    |
+| 前结算价                 | float64 | -    |
+| 合约调整                 | str     | -    |
+| 停牌                     | str     | -    |
+| 合约总持仓               | float64 | -    |
+| 挂牌原因                 | str     | -    |
+| 原合约代码               | str     | -    |
+| 原合约简称               | str     | -    |
+| 原行权价格               | float64 | -    |
+| 原合约单位               | int64   | -    |
+| 合约到期剩余交易天数     | int64   | -    |
+| 合约到期剩余自然天数     | int64   | -    |
+| 下次合约调整剩余交易天数 | int64   | -    |
+| 下次合约调整剩余自然天数 | int64   | -    |
+| 交易日期                 | object  | -    |
 
 接口示例
 
@@ -1046,37 +1099,39 @@ print(option_current_day_szse_df)
 [656 rows x 29 columns]
 ```
 
-#### 每日统计-上海证券交易所
+(option_daily_stats_sse)=
+### 每日统计-上海证券交易所
 
-接口: option_daily_stats_sse
+接口：option_daily_stats_sse
 
-目标地址: http://www.sse.com.cn/assortment/options/date/
+目标地址：http://www.sse.com.cn/assortment/options/date/
 
-描述: 上海证券交易所-产品-股票期权-每日统计
+描述：上海证券交易所-产品-股票期权-每日统计
 
-限量: 单次返回指定 date 的数据
+限量：单次返回指定 date 的数据
 
 输入参数
 
 | 名称   | 类型  | 描述                   |
 |------|-----|----------------------|
-| date | str | date="20240626"; 交易日 |
+| date | str | date="20240626"；交易日 |
 
 输出参数
 
-| 名称       | 类型           | 描述       |
-|----------|--------------|----------|
-| 合约标的代码   | object       | -        |
-| 合约标的名称   | object       | -        |
-| 合约数量     | int64        | -        |
-| 总成交额     | int64        | 注意单位: 万元 |
-| 总成交量     | int64        | 注意单位: 张  |
-| 认购成交量    | int64        | 注意单位: 张  |
-| 认沽成交量    | int64        | 注意单位: 张  |
-| 认沽/认购    | float64      | 注意单位: %  |
-| 未平仓合约总数  | int64        | -        |
-| 未平仓认购合约数 | floaint64t64 | -        |
-| 未平仓认沽合约数 | int64        | -        |
+| 名称             | 类型    | 描述           |
+|------------------|---------|----------------|
+| 合约标的代码     | str     | -              |
+| 合约标的名称     | str     | -              |
+| 合约数量         | int64   | -              |
+| 总成交额         | int64   | 注意单位：万元 |
+| 总成交量         | int64   | 注意单位：张   |
+| 认购成交量       | int64   | 注意单位：张   |
+| 认沽成交量       | int64   | 注意单位：张   |
+| 认沽/认购        | float64 | 注意单位：%    |
+| 未平仓合约总数   | int64   | -              |
+| 未平仓认购合约数 | float64 | -              |
+| 未平仓认沽合约数 | int64   | -              |
+| 交易日           | object  | -              |
 
 接口示例
 
@@ -1099,37 +1154,37 @@ print(option_daily_stats_sse_df)
 [5 rows x 12 columns]
 ```
 
-#### 每日统计-深圳证券交易所
+(option_daily_stats_szse)=
+### 每日统计-深圳证券交易所
 
-接口: option_daily_stats_szse
+接口：option_daily_stats_szse
 
-目标地址: https://investor.szse.cn/market/option/day/index.html
+目标地址：https://investor.szse.cn/market/option/day/index.html
 
-描述: 深圳证券交易所-市场数据-期权数据-日度概况
+描述：深圳证券交易所-市场数据-期权数据-日度概况
 
-限量: 单次返回指定 date 的数据
+限量：单次返回指定 date 的数据
 
 输入参数
 
 | 名称   | 类型  | 描述                   |
 |------|-----|----------------------|
-| date | str | date="20240626"; 交易日 |
+| date | str | date="20240626"；交易日 |
 
 输出参数
 
 | 名称       | 类型      | 描述      |
 |----------|---------|---------|
-| 合约标的代码   | object  | -       |
-| 合约标的名称   | object  | -       |
-| 成交量      | int64   | 注意单位: 张 |
-| 认购成交量    | int64   | 注意单位: 张 |
-| 认沽成交量    | int64   | 注意单位: 张 |
-| 认沽/认购持仓比 | float64 | 注意单位: % |
-| 未平仓合约总数  | int64   | 注意单位: 张 |
-| 未平仓认购合约数 | int64   | 注意单位: 张 |
-| 未平仓认沽合约数 | int64   | 注意单位: 张 |
+| 合约标的代码   | str     | -       |
+| 合约标的名称   | str     | -       |
+| 成交量      | int64   | 注意单位：张 |
+| 认购成交量    | int64   | 注意单位：张 |
+| 认沽成交量    | int64   | 注意单位：张 |
+| 认沽/认购持仓比 | float64 | 注意单位：% |
+| 未平仓合约总数  | int64   | 注意单位：张 |
+| 未平仓认购合约数 | int64   | 注意单位：张 |
+| 未平仓认沽合约数 | int64   | 注意单位：张 |
 | 交易日      | object  | -       |
-
 
 接口示例
 
@@ -1151,19 +1206,20 @@ print(option_daily_stats_szse_df)
 [4 rows x 10 columns]
 ```
 
-### 金融期权-新浪
+## 金融期权-新浪
 
-#### 中金所
+### 中金所
 
-##### 上证50指数列表
+(option_cffex_sz50_list_sina)=
+#### 上证50指数列表
 
-接口: option_cffex_sz50_list_sina
+接口：option_cffex_sz50_list_sina
 
-目标地址: https://stock.finance.sina.com.cn/futures/view/optionsCffexDP.php/ho/cffex
+目标地址：https://stock.finance.sina.com.cn/futures/view/optionsCffexDP.php/ho/cffex
 
-描述: 中金所-上证50指数-所有合约, 返回的第一个合约为主力合约
+描述：中金所-上证50指数-所有合约，返回的第一个合约为主力合约
 
-限量: 单次返回所有合约
+限量：单次返回所有合约
 
 输入参数
 
@@ -1173,9 +1229,10 @@ print(option_daily_stats_szse_df)
 
 输出参数
 
-| 名称  | 类型  | 描述  |
-|-----|-----|-----|
-| -   | -   | -   |
+| 名称 | 类型 | 描述 |
+|----|----|----|
+| 品种 | object | 指数名称 |
+| 合约 | object | 合约代码，第一行为主力合约 |
 
 接口示例
 
@@ -1189,18 +1246,25 @@ print(option_cffex_sz50_list_sina_df)
 数据示例
 
 ```
-{'上证50指数': ['ho2301', 'ho2303', 'ho2302', 'ho2306', 'ho2312', 'ho2309']}
+       品种      合约
+0  上证50指数  ho2611
+1  上证50指数  ho2612
+2  上证50指数  ho2703
+3  上证50指数  ho2709
+4  上证50指数  ho2706
+5  上证50指数  ho2701
 ```
 
-##### 沪深300指数列表
+(option_cffex_hs300_list_sina)=
+#### 沪深300指数列表
 
-接口: option_cffex_hs300_list_sina
+接口：option_cffex_hs300_list_sina
 
-目标地址: https://stock.finance.sina.com.cn/futures/view/optionsCffexDP.php
+目标地址：https://stock.finance.sina.com.cn/futures/view/optionsCffexDP.php
 
-描述: 中金所-沪深300指数-所有合约, 返回的第一个合约为主力合约
+描述：中金所-沪深300指数-所有合约，返回的第一个合约为主力合约
 
-限量: 单次返回所有合约
+限量：单次返回所有合约
 
 输入参数
 
@@ -1210,9 +1274,10 @@ print(option_cffex_sz50_list_sina_df)
 
 输出参数
 
-| 名称  | 类型  | 描述  |
-|-----|-----|-----|
-| -   | -   | -   |
+| 名称 | 类型 | 描述 |
+|----|----|----|
+| 品种 | object | 指数名称 |
+| 合约 | object | 合约代码，第一行为主力合约 |
 
 接口示例
 
@@ -1226,18 +1291,25 @@ print(option_cffex_hs300_list_sina_df)
 数据示例
 
 ```
-{'沪深300指数': ['io2003', 'io2002', 'io2004', 'io2006', 'io2012', 'io2009']}
+        品种      合约
+0  沪深300指数  io2611
+1  沪深300指数  io2612
+2  沪深300指数  io2703
+3  沪深300指数  io2701
+4  沪深300指数  io2709
+5  沪深300指数  io2706
 ```
 
-##### 中证1000指数列表
+(option_cffex_zz1000_list_sina)=
+#### 中证1000指数列表
 
-接口: option_cffex_zz1000_list_sina
+接口：option_cffex_zz1000_list_sina
 
-目标地址: https://stock.finance.sina.com.cn/futures/view/optionsCffexDP.php
+目标地址：https://stock.finance.sina.com.cn/futures/view/optionsCffexDP.php
 
-描述: 中金所-中证1000指数-所有合约, 返回的第一个合约为主力合约
+描述：中金所-中证1000指数-所有合约，返回的第一个合约为主力合约
 
-限量: 单次返回所有合约
+限量：单次返回所有合约
 
 输入参数
 
@@ -1247,9 +1319,10 @@ print(option_cffex_hs300_list_sina_df)
 
 输出参数
 
-| 名称  | 类型  | 描述  |
-|-----|-----|-----|
-| -   | -   | -   |
+| 名称 | 类型 | 描述 |
+|----|----|----|
+| 品种 | object | 指数名称 |
+| 合约 | object | 合约代码，第一行为主力合约 |
 
 接口示例
 
@@ -1263,18 +1336,25 @@ print(option_cffex_zz1000_list_sina_df)
 数据示例
 
 ```
-{'中证1000指数': ['mo2208', 'mo2209', 'mo2212', 'mo2210', 'mo2306', 'mo2303']}
+         品种      合约
+0  中证1000指数  mo2611
+1  中证1000指数  mo2612
+2  中证1000指数  mo2703
+3  中证1000指数  mo2706
+4  中证1000指数  mo2701
+5  中证1000指数  mo2709
 ```
 
-##### 实时行情-上证50指数
+(option_cffex_sz50_realtime_sina)=
+#### 实时行情-上证50指数
 
-接口: option_cffex_sz50_spot_sina
+接口：option_cffex_sz50_realtime_sina
 
-目标地址: https://stock.finance.sina.com.cn/futures/view/optionsCffexDP.php/ho/cffex
+目标地址：https://stock.finance.sina.com.cn/futures/view/optionsCffexDP.php/ho/cffex
 
-描述: 新浪财经-中金所-上证50指数-指定合约-实时行情
+描述：新浪财经-中金所-上证50指数-指定合约-实时行情
 
-限量: 单次返回指定合约的实时行情
+限量：单次返回指定合约的实时行情
 
 输入参数
 
@@ -1289,12 +1369,12 @@ print(option_cffex_zz1000_list_sina_df)
 | 看涨合约-买量  | int64   | -      |
 | 看涨合约-买价  | float64 | -      |
 | 看涨合约-最新价 | float64 | -      |
-| 看涨合约-卖价  | float   | -      |
+| 看涨合约-卖价  | float64 | -      |
 | 看涨合约-卖量  | int64   | -      |
 | 看涨合约-持仓量 | int64   | -      |
 | 看涨合约-涨跌  | float64 | -      |
 | 行权价      | int64   | -      |
-| 看涨合约-标识  | object  | 看涨合约代码 |
+| 看涨合约-标识  | str     | 看涨合约代码 |
 | 看跌合约-买量  | int64   | -      |
 | 看跌合约-买价  | float64 | -      |
 | 看跌合约-最新价 | float64 | -      |
@@ -1302,15 +1382,15 @@ print(option_cffex_zz1000_list_sina_df)
 | 看跌合约-卖量  | int64   | -      |
 | 看跌合约-持仓量 | int64   | -      |
 | 看跌合约-涨跌  | float64 | -      |
-| 看跌合约-标识  | object  | 看跌合约代码 |
+| 看跌合约-标识  | str     | 看跌合约代码 |
 
 接口示例
 
 ```python
 import akshare as ak
 
-option_cffex_sz50_spot_sina_df = ak.option_cffex_sz50_spot_sina(symbol="ho2303")
-print(option_cffex_sz50_spot_sina_df)
+option_cffex_sz50_realtime_sina_df = ak.option_cffex_sz50_realtime_sina(symbol="ho2303")
+print(option_cffex_sz50_realtime_sina_df)
 ```
 
 数据示例
@@ -1337,15 +1417,16 @@ print(option_cffex_sz50_spot_sina_df)
 17        6     10.0      10.4  ...         6    15.58  ho2303P3000
 ```
 
-##### 实时行情-沪深300指数
+(option_cffex_hs300_realtime_sina)=
+#### 实时行情-沪深300指数
 
-接口: option_cffex_hs300_spot_sina
+接口：option_cffex_hs300_realtime_sina
 
-目标地址: https://stock.finance.sina.com.cn/futures/view/optionsCffexDP.php
+目标地址：https://stock.finance.sina.com.cn/futures/view/optionsCffexDP.php
 
-描述: 新浪财经-中金所-沪深300指数-指定合约-实时行情
+描述：新浪财经-中金所-沪深300指数-指定合约-实时行情
 
-限量: 单次返回指定合约的实时行情
+限量：单次返回指定合约的实时行情
 
 输入参数
 
@@ -1360,12 +1441,12 @@ print(option_cffex_sz50_spot_sina_df)
 | 看涨合约-买量  | int64   | -      |
 | 看涨合约-买价  | float64 | -      |
 | 看涨合约-最新价 | float64 | -      |
-| 看涨合约-卖价  | float   | -      |
+| 看涨合约-卖价  | float64 | -      |
 | 看涨合约-卖量  | int64   | -      |
 | 看涨合约-持仓量 | int64   | -      |
 | 看涨合约-涨跌  | float64 | -      |
 | 行权价      | int64   | -      |
-| 看涨合约-标识  | object  | 看涨合约代码 |
+| 看涨合约-标识  | str     | 看涨合约代码 |
 | 看跌合约-买量  | int64   | -      |
 | 看跌合约-买价  | float64 | -      |
 | 看跌合约-最新价 | float64 | -      |
@@ -1373,15 +1454,15 @@ print(option_cffex_sz50_spot_sina_df)
 | 看跌合约-卖量  | int64   | -      |
 | 看跌合约-持仓量 | int64   | -      |
 | 看跌合约-涨跌  | float64 | -      |
-| 看跌合约-标识  | object  | 看跌合约代码 |
+| 看跌合约-标识  | str     | 看跌合约代码 |
 
 接口示例
 
 ```python
 import akshare as ak
 
-option_cffex_hs300_spot_sina_df = ak.option_cffex_hs300_spot_sina(symbol="io2104")
-print(option_cffex_hs300_spot_sina_df)
+option_cffex_hs300_realtime_sina_df = ak.option_cffex_hs300_realtime_sina(symbol="io2104")
+print(option_cffex_hs300_realtime_sina_df)
 ```
 
 数据示例
@@ -1412,15 +1493,16 @@ print(option_cffex_hs300_spot_sina_df)
 21       2    1.600    1.800    2.000  ...       1      196     5.18  io2202P5600
 ```
 
-##### 实时行情-中证1000指数
+(option_cffex_zz1000_realtime_sina)=
+#### 实时行情-中证1000指数
 
-接口: option_cffex_zz1000_spot_sina
+接口：option_cffex_zz1000_realtime_sina
 
-目标地址: https://stock.finance.sina.com.cn/futures/view/optionsCffexDP.php
+目标地址：https://stock.finance.sina.com.cn/futures/view/optionsCffexDP.php
 
-描述: 新浪财经-中金所-中证1000指数-指定合约-实时行情
+描述：新浪财经-中金所-中证1000指数-指定合约-实时行情
 
-限量: 单次返回指定合约的实时行情
+限量：单次返回指定合约的实时行情
 
 输入参数
 
@@ -1435,12 +1517,12 @@ print(option_cffex_hs300_spot_sina_df)
 | 看涨合约-买量  | int64   | -      |
 | 看涨合约-买价  | float64 | -      |
 | 看涨合约-最新价 | float64 | -      |
-| 看涨合约-卖价  | float   | -      |
+| 看涨合约-卖价  | float64 | -      |
 | 看涨合约-卖量  | int64   | -      |
 | 看涨合约-持仓量 | int64   | -      |
 | 看涨合约-涨跌  | float64 | -      |
 | 行权价      | int64   | -      |
-| 看涨合约-标识  | object  | 看涨合约代码 |
+| 看涨合约-标识  | str     | 看涨合约代码 |
 | 看跌合约-买量  | int64   | -      |
 | 看跌合约-买价  | float64 | -      |
 | 看跌合约-最新价 | float64 | -      |
@@ -1448,15 +1530,15 @@ print(option_cffex_hs300_spot_sina_df)
 | 看跌合约-卖量  | int64   | -      |
 | 看跌合约-持仓量 | int64   | -      |
 | 看跌合约-涨跌  | float64 | -      |
-| 看跌合约-标识  | object  | 看跌合约代码 |
+| 看跌合约-标识  | str     | 看跌合约代码 |
 
 接口示例
 
 ```python
 import akshare as ak
 
-option_cffex_zz1000_spot_sina_df = ak.option_cffex_zz1000_spot_sina(symbol="mo2208")
-print(option_cffex_zz1000_spot_sina_df)
+option_cffex_zz1000_realtime_sina_df = ak.option_cffex_zz1000_realtime_sina(symbol="mo2208")
+print(option_cffex_zz1000_realtime_sina_df)
 ```
 
 数据示例
@@ -1483,21 +1565,22 @@ print(option_cffex_zz1000_spot_sina_df)
 17        6      3.4       3.6  ...        21    30.39  mo2208P7900
 ```
 
-##### 日频行情-上证50指数
+(option_cffex_sz50_daily_sina)=
+#### 日频行情-上证50指数
 
-接口: option_cffex_sz50_daily_sina
+接口：option_cffex_sz50_daily_sina
 
-目标地址: https://stock.finance.sina.com.cn/futures/view/optionsCffexDP.php/ho/cffex
+目标地址：https://stock.finance.sina.com.cn/futures/view/optionsCffexDP.php/ho/cffex
 
-描述: 中金所-上证50指数-指定合约-日频行情
+描述：中金所-上证50指数-指定合约-日频行情
 
-限量: 单次返回指定合约的日频行情
+限量：单次返回指定合约的日频行情
 
 输入参数
 
 | 名称     | 类型  | 描述                                                                                         |
 |--------|-----|--------------------------------------------------------------------------------------------|
-| symbol | str | symbol="ho2303P2350"; 具体合约代码(包括看涨和看跌标识), 可以通过 ak.option_cffex_sz50_spot_sina 中的 call-标识 获取 |
+| symbol | str | symbol="ho2303P2350"；具体合约代码（包括看涨和看跌标识），可以通过 ak.option_cffex_sz50_realtime_sina 中的 call-标识 获取 |
 
 输出参数
 
@@ -1534,21 +1617,22 @@ print(option_cffex_sz50_daily_sina_df)
 8  2023-01-03  10.6  12.0   7.4    7.6       4
 ```
 
-##### 日频行情-沪深300指数
+(option_cffex_hs300_daily_sina)=
+#### 日频行情-沪深300指数
 
-接口: option_cffex_hs300_daily_sina
+接口：option_cffex_hs300_daily_sina
 
-目标地址: https://stock.finance.sina.com.cn/futures/view/optionsCffexDP.php
+目标地址：https://stock.finance.sina.com.cn/futures/view/optionsCffexDP.php
 
-描述: 中金所-沪深300指数-指定合约-日频行情
+描述：中金所-沪深300指数-指定合约-日频行情
 
-限量: 单次返回指定合约的日频行情
+限量：单次返回指定合约的日频行情
 
 输入参数
 
 | 名称     | 类型  | 描述                                                                                          |
 |--------|-----|---------------------------------------------------------------------------------------------|
-| symbol | str | symbol="io2202P4350"; 具体合约代码(包括看涨和看跌标识), 可以通过 ak.option_cffex_hs300_spot_sina 中的 call-标识 获取 |
+| symbol | str | symbol="io2202P4350"；具体合约代码（包括看涨和看跌标识），可以通过 ak.option_cffex_hs300_realtime_sina 中的 call-标识 获取 |
 
 输出参数
 
@@ -1615,21 +1699,22 @@ print(option_cffex_hs300_daily_sina_df)
 38  2022-01-21   5.8   7.6   5.4    7.6     265
 ```
 
-##### 日频行情-中证1000指数
+(option_cffex_zz1000_daily_sina)=
+#### 日频行情-中证1000指数
 
-接口: option_cffex_zz1000_daily_sina
+接口：option_cffex_zz1000_daily_sina
 
-目标地址: https://stock.finance.sina.com.cn/futures/view/optionsCffexDP.php
+目标地址：https://stock.finance.sina.com.cn/futures/view/optionsCffexDP.php
 
-描述: 中金所-中证1000指数-指定合约-日频行情
+描述：中金所-中证1000指数-指定合约-日频行情
 
-限量: 单次返回指定合约的日频行情
+限量：单次返回指定合约的日频行情
 
 输入参数
 
 | 名称     | 类型  | 描述                                                                                           |
 |--------|-----|----------------------------------------------------------------------------------------------|
-| symbol | str | symbol="mo2208P6200"; 具体合约代码(包括看涨和看跌标识), 可以通过 ak.option_cffex_zz1000_spot_sina 中的 call-标识 获取 |
+| symbol | str | symbol="mo2208P6200"；具体合约代码（包括看涨和看跌标识），可以通过 ak.option_cffex_zz1000_realtime_sina 中的 call-标识 获取 |
 
 输出参数
 
@@ -1662,17 +1747,18 @@ print(option_cffex_zz1000_daily_sina_df)
 4  2022-08-01   8.4  12.4  6.0    6.4     572
 ```
 
-#### 上交所
+### 上交所
 
-##### 合约到期月份列表
+(option_sse_list_sina)=
+#### 合约到期月份列表
 
-接口: option_sse_list_sina
+接口：option_sse_list_sina
 
-目标地址: https://stock.finance.sina.com.cn/futures/view/optionsCffexDP.php
+目标地址：https://stock.finance.sina.com.cn/futures/view/optionsCffexDP.php
 
-描述: 获取期权-上交所-50ETF-合约到期月份列表
+描述：获取期权-上交所-50ETF-合约到期月份列表
 
-限量: 单次返回指定品种的到期月份列表
+限量：单次返回指定品种的到期月份列表
 
 输入参数
 
@@ -1683,9 +1769,9 @@ print(option_cffex_zz1000_daily_sina_df)
 
 输出参数
 
-| 名称  | 类型  | 描述  |
-|-----|-----|-----|
-| -   | -   | -   |
+| 名称 | 类型 | 描述 |
+|----|----|----|
+| 到期月份 | object | 合约到期月份，如 202612 |
 
 接口示例
 
@@ -1699,18 +1785,23 @@ print(option_sse_list_sina_df)
 数据示例
 
 ```
-['202002', '202003', '202006', '202009']
+     到期月份
+0  202611
+1  202612
+2  202703
+3  202706
 ```
 
-##### 合约到期月份列表
+(option_sse_expire_day_sina)=
+#### 合约到期月份列表
 
-接口: option_sse_expire_day_sina
+接口：option_sse_expire_day_sina
 
-目标地址: https://stock.finance.sina.com.cn/futures/view/optionsCffexDP.php
+目标地址：https://stock.finance.sina.com.cn/futures/view/optionsCffexDP.php
 
-描述: 获取指定到期月份指定品种的剩余到期时间
+描述：获取指定到期月份指定品种的剩余到期时间
 
-限量: 单次返回指定品种的品种的剩余到期时间
+限量：单次返回指定品种的品种的剩余到期时间
 
 输入参数
 
@@ -1722,41 +1813,44 @@ print(option_sse_list_sina_df)
 
 输出参数
 
-| 名称  | 类型  | 描述  |
-|-----|-----|-----|
-| -   | -   | -   |
+| 名称 | 类型 | 描述 |
+|----|----|----|
+| 到期日 | object | - |
+| 剩余天数 | int64 | 距到期日的自然日天数 |
 
 接口示例
 
 ```python
 import akshare as ak
 
-option_sse_expire_day_sina_df = ak.option_sse_expire_day_sina(trade_date="202002", symbol="50ETF", exchange="null")
+option_sse_expire_day_sina_df = ak.option_sse_expire_day_sina(trade_date="202612", symbol="50ETF", exchange="null")
 print(option_sse_expire_day_sina_df)
 ```
 
 数据示例
 
 ```
-('2020-02-26', 3)
+          到期日  剩余天数
+0  2026-12-23    38
 ```
 
-##### 所有合约的代码
+(option_sse_codes_sina)=
+#### 所有合约的代码
 
-接口: option_sse_codes_sina
+接口：option_sse_codes_sina
 
-目标地址: https://stock.finance.sina.com.cn/futures/view/optionsCffexDP.php
+目标地址：https://stock.finance.sina.com.cn/futures/view/optionsCffexDP.php
 
-描述: 新浪期权-看涨看跌合约合约的代码
+描述：新浪期权-看涨看跌合约合约的代码
 
-限量: 单次返回指定 symbol 合约的代码
+限量：单次返回指定 symbol 合约的代码
 
 输入参数
 
 | 名称         | 类型  | 描述                                        |
 |------------|-----|-------------------------------------------|
 | symbol     | str | symbol="看涨期权"; choice of {"看涨期权", "看跌期权"} |
-| trade_date | str | trade_date="202002";                      |
+| trade_date | str | trade_date="202612";                      |
 | underlying | str | underlying="510300"                       |
 
 输出参数
@@ -1764,53 +1858,51 @@ print(option_sse_expire_day_sina_df)
 | 名称   | 类型     | 描述  |
 |------|--------|-----|
 | 序号   | int64  | -   |
-| 期权代码 | object | -   |
+| 期权代码 | str    | -   |
 
 接口示例
 
 ```python
 import akshare as ak
 
-option_sse_codes_sina_df = ak.option_sse_codes_sina(trade_date="202002", underlying="510300")
+option_sse_codes_sina_df = ak.option_sse_codes_sina(symbol="看涨期权", trade_date="202612", underlying="510300")
 print(option_sse_codes_sina_df)
 ```
 
 数据示例
 
 ```
-    序号   期权代码
-0    1  10003887
-1    2  10003765
-2    3  10003709
-3    4  10003766
-4    5  10003710
-5    6  10003767
-6    7  10003711
-7    8  10003768
-8    9  10003712
-9   10  10003769
-10  11  10003713
-11  12  10003770
-12  13  10003714
-13  14  10003771
-14  15  10003715
-15  16  10003772
-16  17  10003716
-17  18  10003773
-18  19  10003717
-19  20  10003821
-20  21  10003829
+    序号      期权代码
+0    1  10012663
+1    2  10012623
+2    3  10012591
+3    4  10012545
+4    5  10012433
+5    6  10012133
+6    7  10011805
+7    8  10011443
+8    9  10011444
+9   10  10011445
+10  11  10011446
+11  12  10011447
+12  13  10011448
+13  14  10011449
+14  15  10011450
+15  16  10011451
+16  17  10011547
+17  18  10011591
 ```
 
-##### 实时数据
+(option_sse_realtime_sina)=
+#### 实时数据
 
-接口: option_sse_spot_price_sina
+接口：option_sse_realtime_sina
 
-目标地址: https://stock.finance.sina.com.cn/futures/view/optionsCffexDP.php
+目标地址：https://stock.finance.sina.com.cn/futures/view/optionsCffexDP.php
 
-描述: 期权实时数据
+描述：期权实时数据
 
-限量: 单次返回期权实时数据
+限量：单次返回期权实时数据
 
 输入参数
 
@@ -1830,8 +1922,8 @@ print(option_sse_codes_sina_df)
 ```python
 import akshare as ak
 
-option_sse_spot_price_sina_df = ak.option_sse_spot_price_sina(symbol="10002273")
-print(option_sse_spot_price_sina_df)
+option_sse_realtime_sina_df = ak.option_sse_realtime_sina(symbol="10002273")
+print(option_sse_realtime_sina_df)
 ```
 
 数据示例
@@ -1883,15 +1975,16 @@ print(option_sse_spot_price_sina_df)
 42     成交额           2851394.00
 ```
 
-##### 期权标的物的实时数据
+(option_sse_underlying_realtime_sina)=
+#### 期权标的物的实时数据
 
-接口: option_sse_underlying_spot_price_sina
+接口：option_sse_underlying_realtime_sina
 
-目标地址: https://stock.finance.sina.com.cn/futures/view/optionsCffexDP.php
+目标地址：https://stock.finance.sina.com.cn/futures/view/optionsCffexDP.php
 
-描述: 获取期权标的物的实时数据
+描述：获取期权标的物的实时数据
 
-限量: 单次返回期权标的物的实时数据
+限量：单次返回期权标的物的实时数据
 
 输入参数
 
@@ -1903,16 +1996,16 @@ print(option_sse_spot_price_sina_df)
 
 | 名称 | 类型     | 描述 |
 |----|--------|----|
-| 字段 | object | -  |
-| 值  | object | -  |
+| 字段 | str    | -  |
+| 值  | str    | -  |
 
 接口示例
 
 ```python
 import akshare as ak
 
-option_sse_underlying_spot_price_sina_df = ak.option_sse_underlying_spot_price_sina(symbol="sh510300")
-print(option_sse_underlying_spot_price_sina_df)
+option_sse_underlying_realtime_sina_df = ak.option_sse_underlying_realtime_sina(symbol="sh510300")
+print(option_sse_underlying_realtime_sina_df)
 ```
 
 数据示例
@@ -1954,15 +2047,16 @@ print(option_sse_underlying_spot_price_sina_df)
 32   停牌状态              00
 ```
 
-##### 期权希腊字母信息表
+(option_sse_greeks_sina)=
+#### 期权希腊字母信息表
 
-接口: option_sse_greeks_sina
+接口：option_sse_greeks_sina
 
-目标地址: https://stock.finance.sina.com.cn/futures/view/optionsCffexDP.php
+目标地址：https://stock.finance.sina.com.cn/futures/view/optionsCffexDP.php
 
-描述: 新浪财经-期权希腊字母信息表
+描述：新浪财经-期权希腊字母信息表
 
-限量: 单次返回当前交易日的期权希腊字母信息表
+限量：单次返回当前交易日的期权希腊字母信息表
 
 输入参数
 
@@ -1974,8 +2068,8 @@ print(option_sse_underlying_spot_price_sina_df)
 
 | 名称  | 类型     | 描述  |
 |-----|--------|-----|
-| 字段  | object | -   |
-| 值   | object | -   |
+| 字段  | str    | -   |
+| 值   | str    | -   |
 
 接口示例
 
@@ -2005,21 +2099,22 @@ print(option_sse_greeks_sina_df)
 12    理论价值             0.4591
 ```
 
-##### 期权行情分钟数据
+(option_sse_min_sina)=
+#### 期权行情分钟数据
 
-接口: option_sse_minute_sina
+接口：option_sse_min_sina
 
-目标地址: https://stock.finance.sina.com.cn/futures/view/optionsCffexDP.php
+目标地址：https://stock.finance.sina.com.cn/futures/view/optionsCffexDP.php
 
-描述: 期权行情分钟数据, 只能返还当天的分钟数据
+描述：期权行情分钟数据，只能返还当天的分钟数据
 
-限量: 单次返回期权行情分钟数据
+限量：单次返回指定合约最近一个交易日的分钟数据；合约到期后返回空表
 
 输入参数
 
 | 名称     | 类型  | 描述                |
 |--------|-----|-------------------|
-| symbol | str | symbol="10002273" |
+| symbol | str | symbol="10012663"；期权合约代码，用 option_sse_codes_sina 获取 |
 
 输出参数
 
@@ -2037,36 +2132,38 @@ print(option_sse_greeks_sina_df)
 ```python
 import akshare as ak
 
-option_sse_minute_sina_df = ak.option_sse_minute_sina(symbol="10003720")
-print(option_sse_minute_sina_df)
+option_sse_min_sina_df = ak.option_sse_min_sina(symbol="10012663")
+print(option_sse_min_sina_df)
 ```
 
 数据示例
 
 ```
-      日期        时间      价格  成交     持仓      均价
-0    2022-01-21  09:26:00  0.0000   0      0  0.0000
-1    2022-01-21  09:27:00  0.0000   0      0  0.0000
-2    2022-01-21  09:28:00  0.0000   0      0  0.0000
-3    2022-01-21  09:29:00  0.0000   0      0  0.0000
-4    2022-01-21  09:30:00  0.0011  14  32758  0.0011
-..          ...       ...     ...  ..    ...     ...
-330  2022-01-21  14:56:00  0.0009  40  31816  0.0010
-331  2022-01-21  14:57:00  0.0008   0  31866  0.0010
-332  2022-01-21  14:58:00  0.0008   0      0  0.0010
-333  2022-01-21  14:59:00  0.0008   0      0  0.0010
-334  2022-01-21  15:00:00  0.0008   0  31866  0.0010
+             日期        时间      价格  成交    持仓      均价
+0    2026-11-13  09:30:00  0.0000   0  1381  0.0000
+1    2026-11-13  09:31:00  0.4079   0  1382  0.4079
+2    2026-11-13  09:32:00  0.4079   0  1382  0.4079
+3    2026-11-13  09:33:00  0.4079   0  1382  0.4079
+4    2026-11-13  09:34:00  0.4079   0  1382  0.4079
+..          ...       ...     ...  ..   ...     ...
+236  2026-11-13  14:56:00  0.3522   0  1504  0.3808
+237  2026-11-13  14:57:00  0.3522   0  1504  0.3808
+238  2026-11-13  14:58:00  0.3522   0  1504  0.3808
+239  2026-11-13  14:59:00  0.3522   0  1504  0.3808
+240  2026-11-13  15:00:00  0.3533   1  1505  0.3807
+[241 rows x 6 columns]
 ```
 
-##### 期权行情日数据
+(option_sse_daily_sina)=
+#### 期权行情日数据
 
-接口: option_sse_daily_sina
+接口：option_sse_daily_sina
 
-目标地址: https://stock.finance.sina.com.cn/futures/view/optionsCffexDP.php
+目标地址：https://stock.finance.sina.com.cn/futures/view/optionsCffexDP.php
 
-描述: 期权行情日数据
+描述：期权行情日数据
 
-限量: 单次返回期权行情日数据
+限量：单次返回期权行情日数据
 
 输入参数
 
@@ -2076,14 +2173,14 @@ print(option_sse_minute_sina_df)
 
 输出参数
 
-| 名称  | 类型      | 描述  |
-|-----|---------|-----|
-| 时间  | object  | -   |
-| 开盘  | float64 | -   |
-| 最高  | float64 | -   |
-| 最低  | float64 | -   |
-| 收盘  | float64 | -   |
-| 成交  | int64   | -   |
+| 名称   | 类型    | 描述 |
+|--------|---------|------|
+| 日期   | str     | -    |
+| 开盘   | float64 | -    |
+| 最高   | float64 | -    |
+| 最低   | float64 | -    |
+| 收盘   | float64 | -    |
+| 成交量 | int64   | -    |
 
 接口示例
 
@@ -2114,28 +2211,29 @@ print(option_sse_daily_sina_df)
 13  2020-02-21  0.4550  0.4799  0.4477  0.4550   1892291
 ```
 
-##### 期权行情分时数据-新浪
+(option_finance_min_sina)=
+#### 期权行情分时数据-新浪
 
-接口: option_finance_minute_sina
+接口：option_finance_min_sina
 
-目标地址: https://stock.finance.sina.com.cn/option/quotes.html
+目标地址：https://stock.finance.sina.com.cn/option/quotes.html
 
-描述: 新浪财经-金融期权-股票期权分时行情数据
+描述：新浪财经-金融期权-股票期权分时行情数据
 
-限量: 单次返回指定期权的分时行情数据
+限量：单次返回指定期权的分时行情数据
 
 输入参数
 
 | 名称     | 类型  | 描述                                                      |
 |--------|-----|---------------------------------------------------------|
-| symbol | str | symbol="10002530"; 通过 **ak.option_sse_codes_sina()** 获取 |
+| symbol | str | symbol="10002530"；通过 **ak.option_sse_codes_sina()** 获取 |
 
 输出参数
 
 | 名称            | 类型      | 描述  |
 |---------------|---------|-----|
-| date          | object  | -   |
-| time          | object  | -   |
+| date          | str     | -   |
+| time          | str     | -   |
 | price         | float64 | -   |
 | average_price | float64 | -   |
 | volume        | int64   | -   |
@@ -2145,8 +2243,8 @@ print(option_sse_daily_sina_df)
 ```python
 import akshare as ak
 
-option_finance_minute_sina_df = ak.option_finance_minute_sina(symbol="10002415")
-print(option_finance_minute_sina_df)
+option_finance_min_sina_df = ak.option_finance_min_sina(symbol="10002415")
+print(option_finance_min_sina_df)
 ```
 
 数据示例
@@ -2166,31 +2264,32 @@ print(option_finance_minute_sina_df)
 1223  2020-07-17  15:00:00  1.3757        1.3679      1
 ```
 
-##### 期权行情分时数据-东财
+(option_min_em)=
+#### 期权行情分时数据-东财
 
-接口: option_minute_em
+接口：option_min_em
 
-目标地址: https://wap.eastmoney.com/quote/stock/151.cu2404P61000.html
+目标地址：https://wap.eastmoney.com/quote/stock/151.cu2404P61000.html
 
-描述: 东方财富网-行情中心-期权市场-分时行情
+描述：东方财富网-行情中心-期权市场-分时行情
 
-限量: 单次返回指定 symbol 的分时行情数据; 只能获取近期合约的数据
+限量：单次返回指定 symbol 的分时行情数据；只能获取近期合约的数据
 
 输入参数
 
 | 名称     | 类型  | 描述                                                       |
 |--------|-----|----------------------------------------------------------|
-| symbol | str | symbol="MO2402-C-5400"; 通过 **ak.option_current_em()** 获取 |
+| symbol | str | symbol="MO2402-C-5400"；通过 **ak.option_realtime_em()** 获取 |
 
 输出参数
 
 | 名称     | 类型     | 描述      |
 |--------|--------|---------|
-| time   | object | -       |
+| time   | str    | -       |
 | close  | int64  | -       |
 | high   | int64  | -       |
 | low    | int64  | -       |
-| volume | int64  | 注意单位: 手 |
+| volume | int64  | 注意单位：手 |
 | amount | int64  | -       |
 
 接口示例
@@ -2198,8 +2297,8 @@ print(option_finance_minute_sina_df)
 ```python
 import akshare as ak
 
-option_minute_em_df = ak.option_minute_em(symbol="MO2402-C-5400")
-print(option_minute_em_df)
+option_min_em_df = ak.option_min_em(symbol="MO2402-C-5400")
+print(option_min_em_df)
 ```
 
 数据示例
@@ -2220,15 +2319,16 @@ print(option_minute_em_df)
 [241 rows x 6 columns]
 ```
 
-### 期权实时行情-东方财富
+(option_realtime_em)=
+## 期权实时行情-东方财富
 
-接口: option_current_em
+接口：option_realtime_em
 
-目标地址: https://quote.eastmoney.com/center/qqsc.html
+目标地址：https://quote.eastmoney.com/center/qqsc.html
 
-描述: 东方财富网-行情中心-期权市场
+描述：东方财富网-行情中心-期权市场
 
-限量: 单次返回全部合约的实时行情
+限量：单次返回全部合约的实时行情
 
 输入参数
 
@@ -2240,11 +2340,11 @@ print(option_minute_em_df)
 
 | 名称   | 类型      | 描述      |
 |------|---------|---------|
-| 代码   | object  | -       |
+| 代码   | str     | -       |
 | 名称   | object  | -       |
 | 最新价  | float64 | -       |
 | 涨跌额  | float64 | -       |
-| 涨跌幅  | float64 | 注意单位: % |
+| 涨跌幅  | float64 | 注意单位：% |
 | 成交量  | float64 | -       |
 | 成交额  | float64 | -       |
 | 持仓量  | float64 | -       |
@@ -2260,8 +2360,8 @@ print(option_minute_em_df)
 ```python
 import akshare as ak
 
-option_current_em_df = ak.option_current_em()
-print(option_current_em_df)
+option_realtime_em_df = ak.option_realtime_em()
+print(option_realtime_em_df)
 ```
 
 数据示例
@@ -2282,15 +2382,16 @@ print(option_current_em_df)
 [16840 rows x 15 columns]
 ```
 
-### 期权龙虎榜-金融期权
+(option_lhb_em)=
+## 期权龙虎榜-金融期权
 
-接口: option_lhb_em
+接口：option_lhb_em
 
-目标地址: https://data.eastmoney.com/other/qqlhb.html
+目标地址：https://data.eastmoney.com/other/qqlhb.html
 
-描述: 东方财富网-数据中心-期货期权-期权龙虎榜单-金融期权
+描述：东方财富网-数据中心-期货期权-期权龙虎榜单-金融期权
 
-限量: 单次返回指定 symbol, indicator 和 trade_date 的所有数据
+限量：单次返回指定 symbol, indicator 和 trade_date 的所有数据
 
 输入参数
 
@@ -2298,21 +2399,21 @@ print(option_current_em_df)
 |------------|-----|-----------------------------------------------------------------------------------------------------|
 | symbol     | str | symbol="510050"; choice of {"510050", "510300", "159919"}                                           |
 | indicator  | str | indicator="期权交易情况-认沽交易量"; choice of {"期权交易情况-认沽交易量","期权持仓情况-认沽持仓量", "期权交易情况-认购交易量", "期权持仓情况-认购持仓量"} |
-| trade_date | str | trade_date="20220121"                                                                               |
+| date | str | date="20220121"                                                                               |
 
 输出参数
 
 | 名称      | 类型      | 描述                   |
 |---------|---------|----------------------|
-| 交易类型    | object  | -                    |
+| 交易类型    | str     | -                    |
 | 交易日期    | object  | -                    |
-| 证券代码    | object  | -                    |
-| 标的名称    | object  | -                    |
+| 证券代码    | str     | -                    |
+| 标的名称    | str     | -                    |
 | 名次      | float64 | -                    |
-| 机构      | object  | -                    |
-| XX量     | float64 | 注意: 根据 indicator 而变化 |
+| 机构      | str     | -                    |
+| XX量     | float64 | 注意：根据 indicator 而变化 |
 | 增减      | float64 | -                    |
-| 净XX量    | float64 | 注意: 根据 indicator 而变化 |
+| 净XX量    | float64 | 注意：根据 indicator 而变化 |
 | 占总交易量比例 | float64 | -                    |
 
 接口示例
@@ -2320,7 +2421,7 @@ print(option_current_em_df)
 ```python
 import akshare as ak
 
-option_lhb_em_df = ak.option_lhb_em(symbol="510300", indicator="期权持仓情况-认沽持仓量", trade_date="20220121")
+option_lhb_em_df = ak.option_lhb_em(symbol="510300", indicator="期权持仓情况-认沽持仓量", date="20220121")
 print(option_lhb_em_df)
 ```
 
@@ -2337,15 +2438,16 @@ print(option_lhb_em_df)
 6  认沽持仓量  2022-01-21  510300  300ETF  ...   700744.0  -4187.0  -65535.0  0.340073
 ```
 
-### 期权价值分析-金融期权
+(option_value_analysis_em)=
+## 期权价值分析-金融期权
 
-接口: option_value_analysis_em
+接口：option_value_analysis_em
 
-目标地址: https://data.eastmoney.com/other/valueAnal.html
+目标地址：https://data.eastmoney.com/other/valueAnal.html
 
-描述: 东方财富网-数据中心-特色数据-期权价值分析
+描述：东方财富网-数据中心-特色数据-期权价值分析
 
-限量: 单次返回所有数据
+限量：单次返回所有数据
 
 输入参数
 
@@ -2357,16 +2459,16 @@ print(option_lhb_em_df)
 
 | 名称       | 类型      | 描述                                                        |
 |----------|---------|-----------------------------------------------------------|
-| 期权代码     | object  | -                                                         |
-| 期权名称     | object  | -                                                         |
+| 期权代码     | str     | -                                                         |
+| 期权名称     | str     | -                                                         |
 | 最新价      | float64 | -                                                         |
-| 时间价值     | float64 | 注意: 指在期权剩余有效期内，合约标的价格变动有利于期权权利方的可能性。时间价值和内在价值共同构成期权的总价值。  |
-| 内在价值     | float64 | 注意: 指假如期权立即履行时该期权的价值，只能为正数或者为零。内在价值与时间价值共同构成期权的总价值。       |
-| 隐含波动率    | float64 | 注意: 指期权市场投资者在进行期权交易时对未来波动率的认识，且该认识已反映在期权的定价过程中。           |
-| 理论价格     | float64 | 注意: 采用 Black-Scholes 期权定价模型，推导出的期权理论价格。                   |
-| 标的名称     | object  | -                                                         |
+| 时间价值     | float64 | 注意：指在期权剩余有效期内，合约标的价格变动有利于期权权利方的可能性。时间价值和内在价值共同构成期权的总价值。  |
+| 内在价值     | float64 | 注意：指假如期权立即履行时该期权的价值，只能为正数或者为零。内在价值与时间价值共同构成期权的总价值。       |
+| 隐含波动率    | float64 | 注意：指期权市场投资者在进行期权交易时对未来波动率的认识，且该认识已反映在期权的定价过程中。           |
+| 理论价格     | float64 | 注意：采用 Black-Scholes 期权定价模型，推导出的期权理论价格。                   |
+| 标的名称     | str     | -                                                         |
 | 标的最新价    | float64 | -                                                         |
-| 标的近一年波动率 | float64 | 注意: 指一种衡量股票价格变化剧烈程度的指标，一般用百分数表示。股价波动率与认购期权、认沽期权价值均为正相关关系。 |
+| 标的近一年波动率 | float64 | 注意：指一种衡量股票价格变化剧烈程度的指标，一般用百分数表示。股价波动率与认购期权、认沽期权价值均为正相关关系。 |
 | 到期日      | object  | -                                                         |
 
 接口示例
@@ -2396,15 +2498,16 @@ print(option_value_analysis_em_df)
 [664 rows x 11 columns]
 ```
 
-### 期权风险分析-金融期权
+(option_risk_analysis_em)=
+## 期权风险分析-金融期权
 
-接口: option_risk_analysis_em
+接口：option_risk_analysis_em
 
-目标地址: https://data.eastmoney.com/other/riskanal.html
+目标地址：https://data.eastmoney.com/other/riskanal.html
 
-描述: 东方财富网-数据中心-特色数据-期权风险分析
+描述：东方财富网-数据中心-特色数据-期权风险分析
 
-限量: 单次返回所有数据
+限量：单次返回所有数据
 
 输入参数
 
@@ -2416,17 +2519,17 @@ print(option_value_analysis_em_df)
 
 | 名称     | 类型      | 描述                                                                                 |
 |--------|---------|------------------------------------------------------------------------------------|
-| 期权代码   | object  | -                                                                                  |
-| 期权名称   | object  | -                                                                                  |
+| 期权代码   | str     | -                                                                                  |
+| 期权名称   | str     | -                                                                                  |
 | 最新价    | float64 | -                                                                                  |
-| 涨跌幅    | float64 | 注意单位: %;                                                                           |
-| 杠杆比率   | float64 | 注意: 杠杆比率=标价价格÷期权价格，杠杆反映投资标的相对投资期权的成本比例。                                            |
-| 实际杠杆比率 | float64 | 注意: 实际杠杆比率=对冲值×杠杆比率，透过实际杠杆比率，投资者可知道当标的涨跌1%时，期权的理论价格会变动多少个百分点。                      |
-| Delta  | float64 | 注意: 指期权标的股票价格变化对期权价格的影响程度。Delta=期权价格变化/期权标的股票价格变化。股票价格与认购期权价值为正相关关系，与认沽期权价值为负相关关系。 |
-| Gamma  | float64 | 注意: 指期权标的股票价格变化对Delta值的影响程度。Gamma=Delta的变化／期权标的股票价格变化。                             |
-| Vega   | float64 | 注意: 指合约标的证券价格波动率变化对期权价值的影响程度。Vega=期权价值变化/波动率的变化。波动率与认购、认沽期权价值均为正相关关系。              |
-| Rho    | float64 | 注意: 指无风险利率变化对期权价格的影响程度。Rho=期权价格的变化／无风险利率的变化。市场无风险利率与认购期权价值为正相关，与认沽期权为负相关。          |
-| Theta  | float64 | 注意: 指到期时间变化对期权价值的影响程度。Theta=期权价值变化/到期时间变化。到期期限与认购、认沽期权价值均为正相关关系。                   |
+| 涨跌幅    | float64 | 注意单位：%;                                                                           |
+| 杠杆比率   | float64 | 注意：杠杆比率=标价价格÷期权价格，杠杆反映投资标的相对投资期权的成本比例。                                            |
+| 实际杠杆比率 | float64 | 注意：实际杠杆比率=对冲值×杠杆比率，透过实际杠杆比率，投资者可知道当标的涨跌1%时，期权的理论价格会变动多少个百分点。                      |
+| Delta  | float64 | 注意：指期权标的股票价格变化对期权价格的影响程度。Delta=期权价格变化/期权标的股票价格变化。股票价格与认购期权价值为正相关关系，与认沽期权价值为负相关关系。 |
+| Gamma  | float64 | 注意：指期权标的股票价格变化对Delta值的影响程度。Gamma=Delta的变化／期权标的股票价格变化。                             |
+| Vega   | float64 | 注意：指合约标的证券价格波动率变化对期权价值的影响程度。Vega=期权价值变化/波动率的变化。波动率与认购、认沽期权价值均为正相关关系。              |
+| Rho    | float64 | 注意：指无风险利率变化对期权价格的影响程度。Rho=期权价格的变化／无风险利率的变化。市场无风险利率与认购期权价值为正相关，与认沽期权为负相关。          |
+| Theta  | float64 | 注意：指到期时间变化对期权价值的影响程度。Theta=期权价值变化/到期时间变化。到期期限与认购、认沽期权价值均为正相关关系。                   |
 | 到期日    | object  | -                                                                                  |
 
 接口示例
@@ -2456,15 +2559,16 @@ print(option_risk_analysis_em_df)
 [664 rows x 12 columns]
 ```
 
-### 期权折溢价-金融期权
+(option_premium_analysis_em)=
+## 期权折溢价-金融期权
 
-接口: option_premium_analysis_em
+接口：option_premium_analysis_em
 
-目标地址: https://data.eastmoney.com/other/premium.html
+目标地址：https://data.eastmoney.com/other/premium.html
 
-描述: 东方财富网-数据中心-特色数据-期权折溢价
+描述：东方财富网-数据中心-特色数据-期权折溢价
 
-限量: 单次返回所有数据
+限量：单次返回所有数据
 
 输入参数
 
@@ -2476,16 +2580,16 @@ print(option_risk_analysis_em_df)
 
 | 名称    | 类型      | 描述                                                  |
 |-------|---------|-----------------------------------------------------|
-| 期权代码  | object  | -                                                   |
-| 期权名称  | object  | -                                                   |
+| 期权代码  | str     | -                                                   |
+| 期权名称  | str     | -                                                   |
 | 最新价   | float64 | -                                                   |
-| 涨跌幅   | float64 | 注意单位: %;                                            |
+| 涨跌幅   | float64 | 注意单位：%;                                            |
 | 行权价   | float64 | -                                                   |
-| 折溢价率  | float64 | 注意: 折溢价反映的是投资者以现价买入某期权并持有至到期时，标的需要上升或下跌多少才能使这笔投资保本。 |
-| 标的名称  | object  | -                                                   |
+| 折溢价率  | float64 | 注意：折溢价反映的是投资者以现价买入某期权并持有至到期时，标的需要上升或下跌多少才能使这笔投资保本。 |
+| 标的名称  | str     | -                                                   |
 | 标的最新价 | float64 | -                                                   |
 | 标的涨跌幅 | float64 | -                                                   |
-| 盈亏平衡价 | float64 | 注意: 指期权投资者实现投资收益为零时标的证券的价格。                         |
+| 盈亏平衡价 | float64 | 注意：指期权投资者实现投资收益为零时标的证券的价格。                         |
 | 到期日   | object  | -                                                   |
 
 接口示例
@@ -2515,17 +2619,18 @@ print(option_premium_analysis_em_df)
 [664 rows x 11 columns]
 ```
 
-### 商品期权-新浪
+## 商品期权-新浪
 
-#### 当前合约
+(option_commodity_contract_sina)=
+### 当前合约
 
-接口: option_commodity_contract_sina
+接口：option_commodity_contract_sina
 
-目标地址: https://stock.finance.sina.com.cn/futures/view/optionsDP.php
+目标地址：https://stock.finance.sina.com.cn/futures/view/optionsDP.php
 
-描述: 新浪财经-商品期权当前在交易的合约
+描述：新浪财经-商品期权当前在交易的合约
 
-限量: 单次返回指定 symbol 的所有合约数据
+限量：单次返回指定 symbol 的所有合约数据
 
 输入参数
 
@@ -2559,22 +2664,23 @@ print(option_commodity_contract_sina_df)
 3   4  au2203
 ```
 
-#### 当前合约
+(option_commodity_contract_table_sina)=
+### 当前合约
 
-接口: option_commodity_contract_table_sina
+接口：option_commodity_contract_table_sina
 
-目标地址: https://stock.finance.sina.com.cn/futures/view/optionsDP.php
+目标地址：https://stock.finance.sina.com.cn/futures/view/optionsDP.php
 
-描述: 新浪财经-商品期权的 T 型报价表
+描述：新浪财经-商品期权的 T 型报价表
 
-限量: 单次返回指定 symbol 和 contract 的所有数据
+限量：单次返回指定 symbol 和 contract 的所有数据
 
 输入参数
 
 | 名称       | 类型  | 描述                                                               |
 |----------|-----|------------------------------------------------------------------|
 | symbol   | str | symbol="玉米期权"                                                    |
-| contract | str | contract="au2204"; 可以通过 ak.option_commodity_contract_sina() 接口获取 |
+| contract | str | contract="au2204"；可以通过 ak.option_commodity_contract_sina() 接口获取 |
 
 输出参数
 
@@ -2583,12 +2689,12 @@ print(option_commodity_contract_sina_df)
 | 看涨合约-买量     | int64   | -      |
 | 看涨合约-买价     | float64 | -      |
 | 看涨合约-最新价    | float64 | -      |
-| 看涨合约-卖价     | float   | -      |
+| 看涨合约-卖价     | float64 | -      |
 | 看涨合约-卖量     | int64   | -      |
 | 看涨合约-持仓量    | int64   | -      |
 | 看涨合约-涨跌     | float64 | -      |
 | 行权价         | int64   | -      |
-| 看涨合约-看涨期权合约 | object  | 看涨合约代码 |
+| 看涨合约-看涨期权合约 | str     | 看涨合约代码 |
 | 看跌合约-买量     | int64   | -      |
 | 看跌合约-买价     | float64 | -      |
 | 看跌合约-最新价    | float64 | -      |
@@ -2596,7 +2702,7 @@ print(option_commodity_contract_sina_df)
 | 看跌合约-卖量     | int64   | -      |
 | 看跌合约-持仓量    | int64   | -      |
 | 看跌合约-涨跌     | float64 | -      |
-| 看跌合约-看跌期权合约 | object  | 看跌合约代码 |
+| 看跌合约-看跌期权合约 | str     | 看跌合约代码 |
 
 接口示例
 
@@ -2652,21 +2758,22 @@ print(option_commodity_contract_table_sina_df)
 38      NaN      NaN       NaN      NaN  ...        0         0    13.83   zc2103P880
 ```
 
-#### 历史行情
+(option_commodity_hist_sina)=
+### 历史行情
 
-接口: option_commodity_hist_sina
+接口：option_commodity_hist_sina
 
-目标地址: https://stock.finance.sina.com.cn/futures/view/optionsDP.php
+目标地址：https://stock.finance.sina.com.cn/futures/view/optionsDP.php
 
-描述: 新浪财经-商品期权的历史行情数据-日频率
+描述：新浪财经-商品期权的历史行情数据-日频率
 
-限量: 单次返回指定合约的历史行情数据
+限量：单次返回指定合约的历史行情数据
 
 输入参数
 
 | 名称     | 类型  | 描述                                                                           |
 |--------|-----|------------------------------------------------------------------------------|
-| symbol | str | symbol="au2012C328"; 可以通过 ak.option_commodity_contract_table_sina() 获取具体合约代码 |
+| symbol | str | symbol="au2012C328"；可以通过 ak.option_commodity_contract_table_sina() 获取具体合约代码 |
 
 输出参数
 
@@ -2703,53 +2810,54 @@ print(option_commodity_hist_sina_df)
 8  2020-05-07  58.3200  58.3200  57.1400  58.2200      3
 ```
 
-### 商品期权
+## 商品期权
 
-#### 商品期权手续费
+(option_fee_9qihuo)=
+### 商品期权手续费
 
-接口: option_comm_info
+接口：option_fee_9qihuo
 
-目标地址: https://www.9qihuo.com/qiquanshouxufei
+目标地址：https://www.9qihuo.com/qiquanshouxufei
 
-描述: 九期网-商品期权手续费数据
+描述：九期网-商品期权手续费数据
 
-限量: 单次返回指定 symbol 的所有数据
+限量：单次返回指定 symbol 的所有数据
 
 输入参数
 
 | 名称     | 类型  | 描述                                                     |
 |--------|-----|--------------------------------------------------------|
-| symbol | str | symbol="工业硅期权"; 可以通过 ak.option_comm_symbol() 所有 symbol |
+| symbol | str | symbol="工业硅期权"；可以通过 ak.option_fee_symbol_9qihuo() 所有 symbol |
 
 输出参数
 
-| 名称       | 类型     | 描述 |
-|----------|--------|----|
-| 期权品种     | object | -  |
-| 现价       | int64  | -  |
-| 涨/跌停板    | object | -  |
-| 成交量      | int64  | -  |
-| 类型       | object | -  |
-| 权利金      | object | -  |
-| 开仓       | object | -  |
-| 平昨       | object | -  |
-| 平今       | object | -  |
-| 行权       | object | -  |
-| 每跳毛利/元   | int64  | -  |
-| 手续费(开+平) | object | -  |
-| 每跳净利/元   | int64  | -  |
-| 备注       | object | -  |
-| 交易所      | object | -  |
-| 手续费更新时间  | object | -  |
-| 价格更新时间   | object | -  |
+| 名称            | 类型  | 描述 |
+|-----------------|-------|------|
+| 期权品种        | str   | -    |
+| 现价            | int64 | -    |
+| 涨/跌停板       | str   | -    |
+| 成交量          | int64 | -    |
+| 类型            | str   | -    |
+| 权利金          | str   | -    |
+| 开仓            | str   | -    |
+| 平昨            | str   | -    |
+| 平今            | str   | -    |
+| 行权            | str   | -    |
+| 每跳毛利/元     | int64 | -    |
+| `手续费(开+平)` | str   | -    |
+| 每跳净利/元     | int64 | -    |
+| 备注            | str   | -    |
+| 交易所          | str   | -    |
+| 手续费更新时间  | str   | -    |
+| 价格更新时间    | str   | -    |
 
 接口示例
 
 ```python
 import akshare as ak
 
-option_comm_info_df = ak.option_comm_info(symbol="工业硅期权")
-print(option_comm_info_df)
+option_fee_9qihuo_df = ak.option_fee_9qihuo(symbol="工业硅期权")
+print(option_fee_9qihuo_df)
 ```
 
 数据示例
@@ -2770,38 +2878,90 @@ print(option_comm_info_df)
 [308 rows x 17 columns]
 ```
 
-#### 商品期权保证金
+(option_fee_symbol_9qihuo)=
+### 商品期权手续费-品种列表
 
-接口: option_margin
+接口：option_fee_symbol_9qihuo
 
-目标地址: https://www.iweiai.com/qiquan/yuanyou
+目标地址：https://www.9qihuo.com/qiquanshouxufei
 
-描述: 唯爱期货-期权保证金
+描述：九期网-商品期权手续费页面的品种列表，品种名称可作为 option_fee_9qihuo 的 symbol 参数
 
-限量: 单次返回指定 symbol 的所有数据
+限量：单次返回全部品种
+
+输入参数
+
+| 名称 | 类型 | 描述 |
+|----|----|----|
+| -  | -  | -  |
+
+输出参数
+
+| 名称   | 类型  | 描述 |
+|------|-----|----|
+| 品种名称 | str | -  |
+| 品种代码 | str | -  |
+
+接口示例
+
+```python
+import akshare as ak
+
+option_fee_symbol_9qihuo_df = ak.option_fee_symbol_9qihuo()
+print(option_fee_symbol_9qihuo_df)
+```
+
+数据示例
+
+```
+     品种名称  品种代码
+0    黄金期权  au_o
+1    白银期权  ag_o
+2     锡期权  sn_o
+3     铜期权  cu_o
+4     铝期权  al_o
+..    ...   ...
+85  碳酸锂期权  lc_o
+86  多晶硅卖权  ps_o
+87  工业硅期权  si_o
+88    铂卖权  pd_o
+89    铂买权  pt_o
+[90 rows x 2 columns]
+```
+
+(option_margin)=
+### 商品期权保证金
+
+接口：option_margin
+
+目标地址：https://www.iweiai.com/qiquan/yuanyou
+
+描述：唯爱期货-期权保证金
+
+限量：单次返回指定 symbol 的所有数据
 
 输入参数
 
 | 名称     | 类型  | 描述                                                    |
 |--------|-----|-------------------------------------------------------|
-| symbol | str | symbol="原油"; 可以通过 ak.option_margin_symbol() 所有 symbol |
+| symbol | str | symbol="原油"；可以通过 ak.option_margin_symbol() 所有 symbol |
 
 输出参数
 
-| 名称        | 类型      | 描述 |
-|-----------|---------|----|
-| 合约标的      | object  | -  |
-| 合约代码      | object  | -  |
-| 结算价       | float64 | -  |
-| 交易乘数      | int64   | -  |
-| 买方权利金     | int64   | -  |
-| 卖方保证金     | float64 | -  |
-| 手续费单位     | object  | -  |
-| 开仓手续费     | int64   | -  |
-| 平今手续费     | int64   | -  |
-| 平昨手续费     | int64   | -  |
-| 手续费(开+平今) | int64   | -  |
-| 更新时间      | object  | -  |
+| 名称              | 类型    | 描述 |
+|-------------------|---------|------|
+| 合约标的          | str     | -    |
+| 合约代码          | str     | -    |
+| 结算价            | float64 | -    |
+| 交易乘数          | int64   | -    |
+| 买方权利金        | int64   | -    |
+| 卖方保证金        | float64 | -    |
+| 手续费单位        | str     | -    |
+| 开仓手续费        | int64   | -    |
+| 平今手续费        | int64   | -    |
+| 平昨手续费        | int64   | -    |
+| `手续费(开+平今)` | int64   | -    |
+| 更新时间          | str     | -    |
 
 接口示例
 
@@ -2830,30 +2990,80 @@ print(option_margin_df)
 [106 rows x 12 columns]
 ```
 
-#### 上海期货交易所
+(option_margin_symbol)=
+### 期权保证金-品种列表
 
-接口: option_hist_shfe
+接口：option_margin_symbol
 
-目标地址: https://www.shfe.com.cn/reports/tradedata/dailyandweeklydata/
+目标地址：https://www.iweiai.com/qiquan/yuanyou
 
-描述: 上海期货交易所-商品期权数据
+描述：唯爱期货-期权保证金页面的品种代码与名称，可作为 option_margin 的 symbol 参数
 
-限量: 单次返回指定 symbol 和 trade_date 的期权行情数据, 只能获取 20200824 之后的数据
+限量：单次返回全部品种
+
+输入参数
+
+| 名称 | 类型 | 描述 |
+|----|----|----|
+| -  | -  | -  |
+
+输出参数
+
+| 名称     | 类型  | 描述 |
+|--------|-----|----|
+| symbol | str | -  |
+| url    | str | -  |
+
+接口示例
+
+```python
+import akshare as ak
+
+option_margin_symbol_df = ak.option_margin_symbol()
+print(option_margin_symbol_df)
+```
+
+数据示例
+
+```
+     symbol                                            url
+0      原油期权          https://www.iweiai.com/qiquan/yuanyou
+1    20号胶期权        https://www.iweiai.com/qiquan/20haojiao
+2     国际铜期权        https://www.iweiai.com/qiquan/guojitong
+3   低硫燃料油期权  https://www.iweiai.com/qiquan/diliuranliaoyou
+4      沪铜期权           https://www.iweiai.com/qiquan/hutong
+..      ...                                            ...
+63    工业硅期权        https://www.iweiai.com/qiquan/gongyegui
+64    碳酸锂期权        https://www.iweiai.com/qiquan/tansuanli
+65    多晶硅期权       https://www.iweiai.com/qiquan/duojinggui
+66      铂期权               https://www.iweiai.com/qiquan/bo
+67      钯期权               https://www.iweiai.com/qiquan/ba
+[68 rows x 2 columns]
+```
+
+(option_hist_shfe)=
+### 上海期货交易所
+
+接口：option_hist_shfe
+
+目标地址：https://www.shfe.com.cn/reports/tradedata/dailyandweeklydata/
+
+描述：上海期货交易所-商品期权数据
+
+限量：单次返回指定 symbol 和 trade_date 的期权行情数据，只能获取 20200824 之后的数据
 
 输入参数
 
 | 名称         | 类型  | 描述                                                                                                                              |
 |------------|-----|---------------------------------------------------------------------------------------------------------------------------------|
 | symbol     | str | symbol="铜期权"; choice of {'原油期权', '铜期权', '铝期权', '锌期权', '铅期权', '螺纹钢期权', '镍期权', '锡期权', '氧化铝期权', '黄金期权', '白银期权', '丁二烯橡胶期权', '天胶期权'} |
-| trade_date | str | trade_date="20191017"                                                                                                           |
+| date | str | date="20191017"                                                                                                           |
 
 输出参数
 
-Part-1: 上海期货交易所期权合约行情
-
 | 名称    | 类型      | 描述    |
 |-------|---------|-------|
-| 合约代码  | object  |       |
+| 合约代码  | str     |       |
 | 开盘价   | float64 |       |
 | 最高价   | float64 |       |
 | 最低价   | float64 |       |
@@ -2869,19 +3079,19 @@ Part-1: 上海期货交易所期权合约行情
 | 德尔塔   | float64 | Delta |
 | 行权量   | float64 |       |
 
-注:
-1. 期权报价单位: 铜、天然橡胶为元/吨.
-2. 期权交易单位: 铜为 5 吨/手；天然橡胶为 10 吨/手.
-3. 成交量、持仓量、持仓量变化单位为手, 双边计算；成交额双边计算.
-4. 涨跌1=收盘价-前结算价, 涨跌2=结算价-前结算价.
-5. 合约系列: 具有相同月份标的期货合约的所有期权合约的统称.
-6. 隐含波动率: 根据期权市场交易价格, 利用期权定价模型计算出来的标的期货合约的价格波动率数值.
+注：
+1. 期权报价单位：铜、天然橡胶为元/吨。
+2. 期权交易单位：铜为 5 吨/手；天然橡胶为 10 吨/手。
+3. 成交量、持仓量、持仓量变化单位为手，双边计算；成交额双边计算。
+4. 涨跌1=收盘价-前结算价，涨跌2=结算价-前结算价。
+5. 合约系列：具有相同月份标的期货合约的所有期权合约的统称。
+6. 隐含波动率：根据期权市场交易价格，利用期权定价模型计算出来的标的期货合约的价格波动率数值。
 
 Part-2: 上海期货交易所隐含波动参考值
 
 | 名称    | 类型      | 描述     |
 |-------|---------|--------|
-| 合约系列  | object  |        |
+| 合约系列  | str     |        |
 | 成交量   | float64 | 注意单位：手 |
 | 持仓量   | float64 | 注意单位：手 |
 | 持仓量变化 | float64 | 注意单位：手 |
@@ -2894,10 +3104,10 @@ Part-2: 上海期货交易所隐含波动参考值
 ```python
 import akshare as ak
 
-option_hist_shfe_df = ak.option_hist_shfe(symbol="铝期权", trade_date="20200827")
+option_hist_shfe_df = ak.option_hist_shfe(symbol="铝期权", date="20200827")
 print(option_hist_shfe_df)
 
-option_vol_shfe_df = ak.option_vol_shfe(symbol="天胶期权", trade_date="20250418")
+option_vol_shfe_df = ak.option_vol_shfe(symbol="天胶期权", date="20250418")
 print(option_vol_shfe_df)
 ```
 
@@ -2930,31 +3140,86 @@ part_2: 上海期货交易所隐含波动参考值
 14  al2101                             0    66      0    0.0000   0  0.150241
 ```
 
-#### 大连商品交易所
+(option_vol_shfe)=
+### 商品期权-上海期货交易所-隐含波动率
 
-接口: option_hist_dce
+接口：option_vol_shfe
 
-目标地址: http://www.dce.com.cn/dalianshangpin/xqsj/tjsj26/rtj/rxq/index.html
+目标地址：https://www.shfe.com.cn/reports/tradedata/dailyandweeklydata/
 
-描述: 大连商品交易所-商品期权数据
+描述：上海期货交易所-期权-各合约系列的成交量、持仓量与隐含波动率
 
-限量: 单次返回指定 symbol 和 trade_date 的期权日行情数据
+限量：单次返回指定品种指定交易日的数据
+
+输入参数
+
+| 名称     | 类型  | 描述                                                                                          |
+|--------|-----|---------------------------------------------------------------------------------------------|
+| symbol | str | symbol="铝期权"；choice of {'原油期权', '铜期权', '铝期权', '锌期权', '铅期权', '螺纹钢期权', '镍期权', '锡期权', '氧化铝期权', |
+| date   | str | date="20261113"；交易日                                                                         |
+
+输出参数
+
+| 名称    | 类型      | 描述 |
+|-------|---------|----|
+| 合约系列  | str     | -  |
+| 成交量   | int64   | -  |
+| 持仓量   | int64   | -  |
+| 持仓量变化 | int64   | -  |
+| 成交额   | float64 | -  |
+| 行权量   | int64   | -  |
+| 隐含波动率 | object  | -  |
+
+接口示例
+
+```python
+import akshare as ak
+
+option_vol_shfe_df = ak.option_vol_shfe(symbol="铝期权", date="20261113")
+print(option_vol_shfe_df)
+```
+
+数据示例
+
+```
+     合约系列     成交量     持仓量  持仓量变化         成交额  行权量     隐含波动率
+0  al2612  150223  112769  -2540   8948.4640    0    0.1613
+1  al2701   32134   55581   2868   3397.4925    0  0.158033
+2  al2702      68    2774    -21     10.1370    0  0.151998
+3  al2703     532    2036    410     60.8695    0  0.147961
+4  al2704      84     638      0     16.7600    0  0.144159
+5  al2705     124     587    -15     24.9995    0  0.142465
+6      小计  183165  174385    702  12458.7225    0
+```
+
+(option_hist_dce)=
+### 大连商品交易所
+
+```{warning}
+大连商品交易所网站目前启用了瑞数反爬虫验证，该接口暂时无法获取数据，详见{ref}`AKShare 常见问题 <faq-dce>`。
+```
+
+接口：option_hist_dce
+
+目标地址：http://www.dce.com.cn/dalianshangpin/xqsj/tjsj26/rtj/rxq/index.html
+
+描述：大连商品交易所-商品期权数据；大连商品交易所网站目前启用了瑞数反爬虫验证，程序请求会被拒绝（HTTP 412），该接口暂时无法使用，详见[常见问题](https://akshare.akfamily.xyz/faq.html#faq-dce)
+
+限量：单次返回指定 symbol 和 trade_date 的期权日行情数据
 
 输入参数
 
 | 名称         | 类型  | 描述                                                                                                                                                                                    |
 |------------|-----|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | symbol     | str | symbol="聚丙烯期权"; choice of {"玉米期权", "豆粕期权", "铁矿石期权", "液化石油气期权", "聚乙烯期权", "聚氯乙烯期权", "聚丙烯期权", "棕榈油期权", "黄大豆1号期权", "黄大豆2号期权", "豆油期权", "乙二醇期权", "苯乙烯期权", "鸡蛋期权", "玉米淀粉期权", "生猪期权", "原木期权"} |
-| trade_date | str | trade_date="20251016"                                                                                                                                                                 |
+| date | str | date="20251016"                                                                                                                                                                 |
 
 输出参数
 
-Part-1: 大连商品交易所期权合约行情
-
 | 名称       | 类型      | 描述 |
 |----------|---------|----|
-| 品种名称     | object  |    |
-| 合约       | object  |    |
+| 品种名称     | str     |    |
+| 合约       | str     |    |
 | 开盘价      | float64 |    |
 | 最高价      | float64 |    |
 | 最低价      | float64 |    |
@@ -2971,7 +3236,7 @@ Part-1: 大连商品交易所期权合约行情
 | 成交额      | float64 |    |
 | 行权量      | int64   |    |
 
-说明:
+说明：
 
 1. 价格：自2019年12月02日起，纤维板报价单位由元/张改为元/立方米
 2. 价格：元/吨，鸡蛋为元/500千克，纤维板为元/立方米，胶合板为元/张，原木为元/立方米
@@ -2987,7 +3252,7 @@ Part-1: 大连商品交易所期权合约行情
 ```python
 import akshare as ak
 
-option_hist_dce_df = ak.option_hist_dce(symbol="聚丙烯期权", trade_date="20251016")
+option_hist_dce_df = ak.option_hist_dce(symbol="聚丙烯期权", date="20251016")
 print(option_hist_dce_df)
 ```
 
@@ -3009,54 +3274,53 @@ print(option_hist_dce_df)
 [355 rows x 17 columns]
 ```
 
-#### 郑州商品交易所
+(option_hist_czce)=
+### 郑州商品交易所
 
-接口: option_hist_czce
+接口：option_hist_czce
 
-目标地址: http://www.czce.com.cn/cn/jysj/mrhq/H770301index_1.htm
+目标地址：http://www.czce.com.cn/cn/jysj/mrhq/H770301index_1.htm
 
-描述: 郑州商品交易所-商品期权数据
+描述：郑州商品交易所-商品期权数据
 
-限量: 单次返回指定 symbol 和 trade_date 的期权行情数据
+限量：单次返回指定 symbol 和 trade_date 的期权行情数据
 
 输入参数
 
 | 名称         | 类型  | 描述                                              |
 |------------|-----|-------------------------------------------------|
-| symbol     | str | symbol="白糖期权"; 交易所上市的期权品种，最早上市的为 20170419 的白糖期权 |
-| trade_date | str | trade_date="20191017"                           |
+| symbol     | str | symbol="白糖期权"；交易所上市的期权品种，最早上市的为 20170419 的白糖期权 |
+| date | str | date="20191017"                           |
 
 输出参数
 
-郑州商品交易所-期权合约行情
+| 名称           | 类型    | 描述 |
+|----------------|---------|------|
+| 合约代码       | str     |      |
+| 昨结算         | float64 |      |
+| 今开盘         | float64 |      |
+| 最高价         | float64 |      |
+| 最低价         | float64 |      |
+| 今收盘         | float64 |      |
+| 今结算         | float64 |      |
+| 涨跌1          | float64 |      |
+| 涨跌2          | float64 |      |
+| `成交量(手)`   | float64 |      |
+| 持仓量         | float64 |      |
+| 增减量         | float64 |      |
+| `成交额(万元)` | float64 |      |
+| DELTA          | float64 |      |
+| 隐含波动率     | float64 |      |
+| 行权量         | float64 |      |
 
-| 名称      | 类型      | 描述  |
-|---------|---------|-----|
-| 品种代码    | object  |     |
-| 昨结算     | float64 |     |
-| 今开盘     | float64 |     |
-| 最高价     | float64 |     |
-| 最低价     | float64 |     |
-| 今收盘     | float64 |     |
-| 今结算     | float64 |     |
-| 涨跌1     | float64 |     |
-| 涨跌2     | float64 |     |
-| 成交量(手)  | float64 |     |
-| 空盘量     | float64 |     |
-| 增减量     | float64 |     |
-| 成交额(万元) | float64 |     |
-| DELTA   | float64 |     |
-| 隐含波动率   | float64 |     |
-| 行权量     | float64 |     |
+说明：
 
-说明:
-
-1. 价格: 元/吨
-2. 成交量、空盘量: 手
-3. 成交额: 万元
-4. 涨跌一: 今收盘-昨结算
-5. 涨跌二: 今结算-昨结算
-6. 隐含波动率: 将当日期权合约的结算价代入期权定价模型, 反推出来的波动率数值
+1. 价格：元/吨
+2. 成交量、空盘量：手
+3. 成交额：万元
+4. 涨跌一：今收盘-昨结算
+5. 涨跌二：今结算-昨结算
+6. 隐含波动率：将当日期权合约的结算价代入期权定价模型，反推出来的波动率数值
 7. 交易所早期的字段名不统一，本接口字段统一为最新值
 
 接口示例
@@ -3064,7 +3328,7 @@ print(option_hist_dce_df)
 ```python
 import akshare as ak
 
-option_hist_czce_df = ak.option_hist_czce(symbol="白糖期权", trade_date="20240711")
+option_hist_czce_df = ak.option_hist_czce(symbol="白糖期权", date="20240711")
 print(option_hist_czce_df)
 ```
 
@@ -3086,31 +3350,98 @@ print(option_hist_czce_df)
 [182 rows x 16 columns]
 ```
 
-#### 广州期货交易所
+(option_hist_yearly_czce)=
+### 商品期权-郑州商品交易所-年度历史行情
 
-接口: option_hist_gfex
+接口：option_hist_yearly_czce
 
-目标地址: http://www.gfex.com.cn/gfex/rihq/hqsj_tjsj.shtml
+目标地址：http://www.czce.com.cn/cn/jysj/lshqxz/H770319index_1.htm
 
-描述: 广州期货交易所-商品期权数据
+描述：郑州商品交易所-交易数据-历史行情下载-期权历史行情，按年度返回指定品种全部合约的日行情
 
-限量: 单次返回指定 symbol 和 trade_date 的期权行情数据
+限量：单次返回指定品种指定年度的全部数据，数据量较大
+
+输入参数
+
+| 名称     | 类型  | 描述                                                                                   |
+|--------|-----|--------------------------------------------------------------------------------------|
+| symbol | str | symbol="SR"；choice of {"白糖": "SR", "棉花": "CF", "PTA": "TA", "甲醇": "MA", "菜籽粕": "RM", |
+| year   | str | year="2021"；需要获取数据的年份，注意品种的上市时间                                                      |
+
+输出参数
+
+| 名称         | 类型      | 描述 |
+|------------|---------|----|
+| 交易日期       | str     | -  |
+| 合约代码       | str     | -  |
+| 昨结算        | str     | -  |
+| 今开盘        | str     | -  |
+| 最高价        | str     | -  |
+| 最低价        | str     | -  |
+| 今收盘        | str     | -  |
+| 今结算        | str     | -  |
+| 涨跌1        | float64 | -  |
+| 涨跌2        | float64 | -  |
+| `成交量(手)` | str     | -  |
+| 持仓量        | str     | -  |
+| 增减量        | str     | -  |
+| `成交额(万元)` | str     | -  |
+| DELTA      | float64 | -  |
+| 隐含波动率      | float64 | -  |
+| 行权量        | str     | -  |
+
+接口示例
+
+```python
+import akshare as ak
+
+option_hist_yearly_czce_df = ak.option_hist_yearly_czce(symbol="SR", year="2021")
+print(option_hist_yearly_czce_df)
+```
+
+数据示例
+
+```
+             交易日期        合约代码     昨结算       今开盘  ... 成交额(万元)   DELTA  隐含波动率 行权量
+0      2021-01-04  SR103C4300  908.00      0.00  ...    0.00  0.9910  30.98   0
+1      2021-01-04  SR103C4400  808.00      0.00  ...    0.00  0.9878  28.52   0
+2      2021-01-04  SR103C4500  708.00      0.00  ...    0.00  0.9838  25.95   0
+3      2021-01-04  SR103C4600  609.00      0.00  ...    0.00  0.9793  23.25   0
+4      2021-01-04  SR103C4700  510.50      0.00  ...    0.00  0.9728  20.48   0
+...           ...         ...     ...       ...  ...     ...     ...    ...  ..
+28565  2021-12-31  SR209P6300  588.50    876.50  ...    2.63 -0.7338  14.63   0
+28566  2021-12-31  SR209P6400  672.50    948.50  ...    2.85 -0.7729  14.98   0
+28567  2021-12-31  SR209P6500  759.00  1,018.50  ...    3.06 -0.8051  15.34   0
+28568  2021-12-31  SR209P6600  848.50  1,090.00  ...    3.27 -0.8338  15.70   0
+28569  2021-12-31  SR209P6700  939.00  1,164.00  ...    8.93 -0.8577  16.07   0
+
+[28570 rows x 17 columns]
+```
+
+(option_hist_gfex)=
+### 广州期货交易所
+
+接口：option_hist_gfex
+
+目标地址：http://www.gfex.com.cn/gfex/rihq/hqsj_tjsj.shtml
+
+描述：广州期货交易所-商品期权数据
+
+限量：单次返回指定 symbol 和 trade_date 的期权行情数据
 
 输入参数
 
 | 名称         | 类型  | 描述                                     |
 |------------|-----|----------------------------------------|
 | symbol     | str | symbol="工业硅"; choice of {"工业硅", "碳酸锂"} |
-| trade_date | str | trade_date="20230724"; 交易日             |
+| date | str | date="20261113"；交易日             |
 
 输出参数
 
-广州期货交易所期权合约行情
-
 | 名称    | 类型      | 描述 |
 |-------|---------|----|
-| 商品名称  | object  |    |
-| 合约名称  | object  |    |
+| 商品名称  | str     |    |
+| 合约名称  | str     |    |
 | 开盘价   | float64 |    |
 | 最高价   | float64 |    |
 | 最低价   | float64 |    |
@@ -3125,9 +3456,8 @@ print(option_hist_czce_df)
 | 持仓量变化 | int64   |    |
 | 成交额   | float64 |    |
 | 行权量   | int64   |    |
-| 隐含波动率 | float64 |    |
 
-说明:
+说明：
 
 1. 价格：元/吨
 2. 成交量、持仓量、持仓量变化：手（按单边计算）
@@ -3137,59 +3467,59 @@ print(option_hist_czce_df)
 6. 合约系列：具有相同月份标的期货合约的所有期权合约的统称
 7. 隐含波动率：根据期权市场价格，利用期权定价模型计算的标的期货合约价格波动率
 
-接口示例-广州期货交易所期权合约行情(工业硅)
+接口示例-广州期货交易所期权合约行情（工业硅）
 
 ```python
 import akshare as ak
 
-option_hist_gfex_df = ak.option_hist_gfex(symbol="工业硅", trade_date="20230418")
+option_hist_gfex_df = ak.option_hist_gfex(symbol="工业硅", date="20261113")
 print(option_hist_gfex_df)
 ```
 
-数据示例-广州期货交易所期权合约行情(工业硅)
+数据示例-广州期货交易所期权合约行情（工业硅）
 
 ```
-      商品名称  合约名称  开盘价  最高价  ...  持仓量变化      成交额  行权量      隐含波动率
-0      工业硅  si2308-C-13000  0.0  0.0  ...      0    0.000    0  22.436477
-1      工业硅  si2308-C-13200  0.0  0.0  ...      0    0.000    0  22.538374
-2      工业硅  si2308-C-13400  0.0  0.0  ...      0    0.000    0  22.493164
-3      工业硅  si2308-C-13600  0.0  0.0  ...      0    0.000    0  22.467333
-4      工业硅  si2308-C-13800  0.0  0.0  ...      0    0.000    0  22.530720
-..     ...             ...  ...  ...  ...    ...      ...  ...        ...
-597    工业硅  si2403-P-17800  0.0  0.0  ...      0    0.000    0  19.727143
-598    工业硅  si2403-P-18000  0.0  0.0  ...      0    0.000    0  19.728669
-599    工业硅  si2403-P-18200  0.0  0.0  ...      0    0.000    0  19.719663
-600  工业硅小计                  NaN  NaN  ...   -427  494.246    1        NaN
-601     总计                  NaN  NaN  ...   -427  494.246    1        NaN
+      商品名称            合约名称  开盘价  最高价  ...    持仓量  持仓量变化        成交额  行权量
+0      工业硅  si2701-C-10000  5.0  5.0  ...    545     -5     0.0645    0
+1      工业硅  si2701-C-10200  3.0  3.0  ...   1264      6     0.0270    0
+2      工业硅  si2701-C-10400  2.0  2.0  ...    249      1     0.0010    0
+3      工业硅  si2701-C-10600  2.0  3.0  ...   2123     50     0.0735    0
+4      工业硅   si2701-C-7400  0.0  0.0  ...      0      0     0.0000    0
+..     ...             ...  ...  ...  ...    ...    ...        ...  ...
+584    工业硅   si2710-P-9500  0.0  0.0  ...      2      0     0.0000    0
+585    工业硅   si2710-P-9600  0.0  0.0  ...      2      0     0.0000    0
+586    工业硅   si2710-P-9700  0.0  0.0  ...      2      0     0.0000    0
+587    工业硅   si2710-P-9800  0.0  0.0  ...      2      0     0.0000    0
+588  工业硅小计                  NaN  NaN  ...  71470   1353  1577.9205    0
+[589 rows x 16 columns]
 ```
 
-#### 广州期货交易所-隐含波动参考值
+(option_vol_gfex)=
+### 广州期货交易所-隐含波动参考值
 
-接口: option_vol_gfex
+接口：option_vol_gfex
 
-目标地址: http://www.gfex.com.cn/gfex/rihq/hqsj_tjsj.shtml
+目标地址：http://www.gfex.com.cn/gfex/rihq/hqsj_tjsj.shtml
 
-描述: 广州期货交易所-商品期权数据-隐含波动参考值
+描述：广州期货交易所-商品期权数据-隐含波动参考值
 
-限量: 单次返回指定 symbol 和 trade_date 的期权行情数据
+限量：单次返回指定 symbol 和 trade_date 的期权行情数据；非交易日返回只有列名的空表
 
 输入参数
 
 | 名称         | 类型  | 描述                                     |
 |------------|-----|----------------------------------------|
 | symbol     | str | symbol="工业硅"; choice of {"工业硅", "碳酸锂"} |
-| trade_date | str | trade_date="20230724"                  |
+| date | str | date="20230724"                  |
 
 输出参数
 
-广州期货交易所-隐含波动参考值
-
 | 名称    | 类型      | 描述 |
 |-------|---------|----|
-| 合约系列  | object  |    |
+| 合约系列  | str     |    |
 | 隐含波动率 | float64 |    |
 
-说明:
+说明：
 
 1. 价格：元/吨
 2. 成交量、持仓量、持仓量变化：手（按单边计算）
@@ -3199,16 +3529,16 @@ print(option_hist_gfex_df)
 6. 合约系列：具有相同月份标的期货合约的所有期权合约的统称
 7. 隐含波动率：根据期权市场价格，利用期权定价模型计算的标的期货合约价格波动率
 
-接口示例-广州期货交易所-隐含波动参考值(工业硅)
+接口示例-广州期货交易所-隐含波动参考值（工业硅）
 
 ```python
 import akshare as ak
 
-option_vol_gfex_df = ak.option_vol_gfex(symbol="工业硅", trade_date="20230418")
+option_vol_gfex_df = ak.option_vol_gfex(symbol="工业硅", date="20230418")
 print(option_vol_gfex_df)
 ```
 
-数据示例-广州期货交易所-隐含波动参考值(工业硅)
+数据示例-广州期货交易所-隐含波动参考值（工业硅）
 
 ```
    合约系列  隐含波动率
@@ -3220,79 +3550,4 @@ print(option_vol_gfex_df)
 5  si2401  19.894257
 6  si2402  19.894257
 7  si2403  19.729307
-```
-
-#### 历史数据
-
-接口: option_czce_hist
-
-目标地址: http://www.czce.com.cn/cn/jysj/lshqxz/H770319index_1.htm
-
-描述: 郑州商品交易所的商品期权历史行情数据
-
-限量: 单次返回指定年份指定品种期权历史行情数据
-
-输入参数
-
-| 名称     | 类型  | 描述                                                                                                                                                                                                                                                                |
-|--------|-----|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| year   | str | year="2019"; 指定年份                                                                                                                                                                                                                                                 |
-| symbol | str | symbol="SR"; choice of {"白糖": "SR", "棉花": "CF", "PTA": "TA", "甲醇": "MA", "菜籽粕": "RM", "动力煤": "ZC", "菜籽油": "OI", "花生": "PK", "对二甲苯": "PX", "烧碱": "SH", "纯碱": "SA", "短纤": "PF", "锰硅": "SM", "硅铁": "SF", "尿素": "UR", "苹果": "AP", "红枣": "CJ", "玻璃": "FG", "瓶片": "PR"} |
-
-输出参数
-
-| 名称      | 类型      | 描述  |
-|---------|---------|-----|
-| 交易日期    | object  |     |
-| 品种代码    | object  |     |
-| 昨结算     | float64 |     |
-| 今开盘     | float64 |     |
-| 最高价     | float64 |     |
-| 最低价     | float64 |     |
-| 今收盘     | float64 |     |
-| 今结算     | float64 |     |
-| 涨跌1     | float64 |     |
-| 涨跌2     | float64 |     |
-| 成交量(手)  | object  |     |
-| 空盘量     | object  |     |
-| 增减量     | object  |     |
-| 成交额(万元) | object  |     |
-| DELTA   | float64 |     |
-| 隐含波动率   | float64 |     |
-| 行权量     | float64 |     |
-
-说明:
-
-1. 价格: 元/吨
-2. 成交量、空盘量: 手
-3. 成交额: 万元
-4. 涨跌一: 今收盘-昨结算
-5. 涨跌二: 今结算-昨结算
-6. 隐含波动率: 将当日期权合约的结算价代入期权定价模型, 反推出来的波动率数值
-
-接口示例
-
-```python
-import akshare as ak
-
-option_hist_yearly_czce_df = ak.option_hist_yearly_czce(symbol="RM", year="2025")
-print(option_hist_yearly_czce_df)
-```
-
-数据示例
-
-```
-       交易日期     合约代码     ...  隐含波动率                       行权量
-0      2025-01-02  RM503C1925  ...  22.64  0
-1      2025-01-02  RM503C1950  ...  22.42  0
-2      2025-01-02  RM503C1975  ...  22.25  0
-3      2025-01-02  RM503C2000  ...  22.12  0
-4      2025-01-02  RM503C2025  ...  22.05  0
-...           ...         ...  ...    ...                              ...
-16067  2025-03-21  RM601P2600  ...  21.49  0
-16068  2025-03-21  RM601P2650  ...  21.78  0
-16069  2025-03-21  RM601P2700  ...  22.11  0
-16070  2025-03-21  RM601P2750  ...  22.48  0
-16071  2025-03-21  RM601P2800  ...  22.90  0
-[16072 rows x 17 columns]
 ```

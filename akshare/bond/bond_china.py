@@ -11,9 +11,9 @@ https://www.chinamoney.com.cn/chinese/mkdatabond/
 from io import StringIO
 
 import pandas as pd
-import requests
 
-from akshare.bond.bond_china_money import bond_china_close_return_map
+from akshare.bond.bond_china_money import bond_zh_close_yield_map_cm
+from akshare.utils import http
 from akshare.utils.cons import headers
 
 
@@ -24,13 +24,13 @@ def bond_spot_quote() -> pd.DataFrame:
     :return: 现券市场做市报价
     :rtype: pandas.DataFrame
     """
-    bond_china_close_return_map()
+    bond_zh_close_yield_map_cm()
     url = "https://www.chinamoney.com.cn/ags/ms/cm-u-md-bond/CbMktMakQuot"
     payload = {
         "flag": "1",
         "lang": "cn",
     }
-    r = requests.post(url=url, data=payload, headers=headers)
+    r = http.post(url=url, data=payload, headers=headers)
     data_json = r.json()
     temp_df = pd.DataFrame(data_json["records"])
     temp_df.columns = [
@@ -94,7 +94,7 @@ def bond_spot_deal() -> pd.DataFrame:
         "lang": "cn",
         "bondName": "",
     }
-    r = requests.post(url=url, data=payload, headers=headers)
+    r = http.post(url=url, data=payload, headers=headers)
     data_json = r.json()
     temp_df = pd.DataFrame(data_json["records"])
     temp_df.columns = [
@@ -140,16 +140,16 @@ def bond_spot_deal() -> pd.DataFrame:
 
 
 def bond_china_yield(
-    start_date: str = "20200204", end_date: str = "20210124"
+    start_date: str = "20251123", end_date: str = "20261113"
 ) -> pd.DataFrame:
     """
     中国债券信息网-国债及其他债券收益率曲线
     https://www.chinabond.com.cn/
     https://yield.chinabond.com.cn/cbweb-pbc-web/pbc/historyQuery?startDate=2019-02-07&endDate=2020-02-04&gjqx=0&qxId=ycqx&locale=cn_ZH
-    注意: end_date - start_date 应该小于一年
-    :param start_date: 需要查询的日期, 返回在该日期之后一年内的数据
+    注意：end_date - start_date 应该小于一年
+    :param start_date: 需要查询的日期，返回在该日期之后一年内的数据
     :type start_date: str
-    :param end_date: 需要查询的日期, 返回在该日期之前一年内的数据
+    :param end_date: 需要查询的日期，返回在该日期之前一年内的数据
     :type end_date: str
     :return: 返回在指定日期之间之前一年内的数据
     :rtype: pandas.DataFrame
@@ -162,7 +162,7 @@ def bond_china_yield(
         "qxId": "ycqx",
         "locale": "cn_ZH",
     }
-    res = requests.get(url, params=params, headers=headers)
+    res = http.get(url, params=params, headers=headers)
     data_text = res.text.replace("&nbsp", "")
     data_df = pd.read_html(StringIO(data_text), header=0)[1]
     data_df["日期"] = pd.to_datetime(data_df["日期"], errors="coerce").dt.date
@@ -174,8 +174,8 @@ def bond_china_yield(
     data_df["7年"] = pd.to_numeric(data_df["7年"], errors="coerce")
     data_df["10年"] = pd.to_numeric(data_df["10年"], errors="coerce")
     data_df["30年"] = pd.to_numeric(data_df["30年"], errors="coerce")
-    data_df.sort_values(by="日期", inplace=True)
-    data_df.reset_index(inplace=True, drop=True)
+    data_df = data_df.sort_values(by="日期")
+    data_df = data_df.reset_index(drop=True)
     return data_df
 
 

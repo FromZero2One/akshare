@@ -6,12 +6,13 @@ Desc: 唯爱期货-期权保证金
 https://www.iweiai.com/qihuo/yuanyou
 """
 
-import requests
 import pandas as pd
 from io import StringIO
 
 from bs4 import BeautifulSoup
 from functools import lru_cache
+
+from akshare.utils import http
 
 
 @lru_cache()
@@ -22,7 +23,7 @@ def option_margin_symbol() -> pd.DataFrame:
     :rtype: pandas.DataFrame
     """
     url = "https://www.iweiai.com/qiquan/yuanyou"
-    r = requests.get(url)
+    r = http.get(url)
     soup = BeautifulSoup(r.content, features="lxml")
     symbol_text = [
         item.get_text() for item in soup.find_all("a") if "qiquan" in item["href"]
@@ -38,7 +39,7 @@ def option_margin_symbol() -> pd.DataFrame:
 def option_margin(symbol: str = "原油期权") -> pd.DataFrame:
     """
     获取商品期权保证金
-    :param symbol: 商品期权品种名称, 如 "原油期权"，可以通过 ak.option_margin_symbol() 获取所有商品期权品种代码和名称
+    :param symbol: 商品期权品种名称，如 "原油期权"，可以通过 ak.option_margin_symbol() 获取所有商品期权品种代码和名称
     :type symbol: str
     :return: 商品期权保证金
     :rtype: pandas.DataFrame
@@ -47,7 +48,7 @@ def option_margin(symbol: str = "原油期权") -> pd.DataFrame:
     url = option_margin_symbol_df[option_margin_symbol_df["symbol"] == symbol][
         "url"
     ].values[0]
-    r = requests.get(url)
+    r = http.get(url)
     soup = BeautifulSoup(r.content, features="lxml")
     updated_time = soup.find_all("small")[0].get_text().strip("最近更新：")
     temp_df = pd.read_html(StringIO(r.text))[0]
@@ -69,3 +70,6 @@ def option_margin(symbol: str = "原油期权") -> pd.DataFrame:
 if __name__ == "__main__":
     option_margin_df = option_margin(symbol="原油期权")
     print(option_margin_df)
+
+    option_margin_symbol_df = option_margin_symbol()
+    print(option_margin_symbol_df)

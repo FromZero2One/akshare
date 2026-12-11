@@ -10,6 +10,7 @@ import json
 import re
 import zipfile
 from io import BytesIO, StringIO
+import warnings
 
 import numpy as np
 import pandas as pd
@@ -17,6 +18,7 @@ import requests
 
 from akshare.futures import cons
 from akshare.futures.requests_fun import requests_link
+from akshare.utils import http
 
 calendar = cons.get_calendar()
 
@@ -29,24 +31,24 @@ def _futures_daily_czce(
     http://www.czce.com.cn/cn/jysj/lshqxz/H770319index_1.htm
     :param date: 需要的日期
     :type date: str
-    :param dataset: 数据集的名称; 此处只需要替换 datahistory2010 中的 2010 即可
+    :param dataset: 数据集的名称；此处只需要替换 datahistory2010 中的 2010 即可
     :type dataset: str
     :return: 指定日期的所有品种行情数据
     :rtype: pandas.DataFrame
     """
     url = f"http://www.czce.com.cn/cn/exchange/{dataset}.zip"
-    r = requests.get(url)
+    r = http.get(url)
     with zipfile.ZipFile(BytesIO(r.content)) as file:
         with file.open(f"{dataset}.txt") as my_file:
             data = my_file.read().decode("gb2312")
             data_df = pd.read_table(StringIO(data), sep=r"|", header=1)
             data_df.columns = [item.strip() for item in data_df.columns]
-            data_df.dropna(axis=1, inplace=True)
+            data_df = data_df.dropna(axis=1)
             for column in data_df.columns:
                 try:
                     data_df[column] = data_df[column].str.strip("\t")
                     data_df[column] = data_df[column].str.replace(",", "")
-                except:  # noqa: E722
+                except Exception:
                     data_df[column] = data_df[column]
     data_df["昨结算"] = pd.to_numeric(data_df["昨结算"])
     data_df["今开盘"] = pd.to_numeric(data_df["今开盘"])
@@ -101,15 +103,15 @@ def _futures_daily_czce(
     ]
     temp_df = data_df[data_df["date"] == pd.Timestamp(date)].copy()
     temp_df["date"] = date
-    temp_df.reset_index(inplace=True, drop=True)
+    temp_df = temp_df.reset_index(drop=True)
     return temp_df
 
 
-def get_cffex_daily(date: str = "20100416") -> pd.DataFrame:
+def futures_daily_cffex(date: str = "20261113") -> pd.DataFrame:
     """
     中国金融期货交易所-日频率交易数据
     http://www.cffex.com.cn/rtj/
-    :param date: 交易日; 数据开始时间为 20100416
+    :param date: 交易日；数据开始时间为 20100416
     :type date: str
     :return: 日频率交易数据
     :rtype: pandas.DataFrame
@@ -123,20 +125,20 @@ def get_cffex_daily(date: str = "20100416") -> pd.DataFrame:
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) "
         "Chrome/108.0.0.0 Safari/537.36",
     }
-    r = requests.get(url, headers=headers)
+    r = http.get(url, headers=headers)
     try:
         with zipfile.ZipFile(BytesIO(r.content)) as file:
             with file.open(f"{date}_1.csv") as my_file:
                 data = my_file.read().decode("gb2312")
                 data_df = pd.read_csv(StringIO(data))
-    except:  # noqa: E722
+    except Exception:
         return pd.DataFrame()
     data_df = data_df[data_df["合约代码"] != "小计"]
     data_df = data_df[data_df["合约代码"] != "合计"]
     data_df = data_df[~data_df["合约代码"].str.contains("IO")]
     data_df = data_df[~data_df["合约代码"].str.contains("MO")]
     data_df = data_df[~data_df["合约代码"].str.contains("HO")]
-    data_df.reset_index(inplace=True, drop=True)
+    data_df = data_df.reset_index(drop=True)
     data_df["合约代码"] = data_df["合约代码"].str.strip()
     symbol_list = data_df["合约代码"].to_list()
     variety_list = [re.compile(r"[a-zA-Z_]+").findall(item)[0] for item in symbol_list]
@@ -196,12 +198,12 @@ def get_cffex_daily(date: str = "20100416") -> pd.DataFrame:
     return data_df
 
 
-def get_gfex_daily(date: str = "20221223") -> pd.DataFrame:
+def futures_daily_gfex(date: str = "20261113") -> pd.DataFrame:
     """
     广州期货交易所-日频率-量价数据
-    广州期货交易所: 工业硅(上市时间: 20221222)
+    广州期货交易所：工业硅（上市时间：20221222）
     http://www.gfex.com.cn/gfex/rihq/hqsj_tjsj.shtml
-    :param date: 日期 format：YYYY-MM-DD 或 YYYYMMDD 或 datetime.date对象，默认为当前交易日
+    :param date: 日期 format: YYYY-MM-DD 或 YYYYMMDD 或 datetime.date对象，默认为当前交易日
     :type date: str or datetime.date
     :return: 广州期货交易所-日频率-量价数据
     :rtype: pandas.DataFrame
@@ -229,10 +231,10 @@ def get_gfex_daily(date: str = "20221223") -> pd.DataFrame:
         "X-Requested-With": "XMLHttpRequest",
         "content-type": "application/x-www-form-urlencoded",
     }
-    r = requests.post(url, data=payload, headers=headers)
+    r = http.post(url, data=payload, headers=headers)
     try:
         data_json = r.json()
-    except:  # noqa: E722
+    except Exception:
         return pd.DataFrame()
     result_df = pd.DataFrame(data_json["data"])
     result_df = result_df[~result_df["variety"].str.contains("小计")]
@@ -272,13 +274,13 @@ def get_gfex_daily(date: str = "20221223") -> pd.DataFrame:
     return result_df
 
 
-def get_ine_daily(date: str = "20241129") -> pd.DataFrame:
+def futures_daily_ine(date: str = "20241129") -> pd.DataFrame:
     """
     上海国际能源交易中心-日频率-量价数据
-    上海国际能源交易中心: 原油期货(上市时间: 20180326); 20号胶期货(上市时间: 20190812)
+    上海国际能源交易中心：原油期货（上市时间：20180326）；20号胶期货（上市时间：20190812）
     trade_price: https://www.ine.cn/statements/daily/?paramid=kx
     trade_note: https://www.ine.cn/data/datanote.dat
-    :param date: 日期 format：YYYY-MM-DD 或 YYYYMMDD 或 datetime.date对象，默认为当前交易日
+    :param date: 日期 format: YYYY-MM-DD 或 YYYYMMDD 或 datetime.date对象，默认为当前交易日
     :type date: str or datetime.date
     :return: 上海国际能源交易中心-日频率-量价数据
     :rtype: pandas.DataFrame or None
@@ -288,11 +290,11 @@ def get_ine_daily(date: str = "20241129") -> pd.DataFrame:
         # warnings.warn(f"{day.strftime('%Y%m%d')}非交易日")
         return pd.DataFrame()
     url = f"https://www.ine.cn/data/tradedata/future/dailydata/kx{day.strftime('%Y%m%d')}.dat"
-    r = requests.get(url, headers=cons.shfe_headers)
+    r = http.get(url, headers=cons.shfe_headers)
     result_df = pd.DataFrame()
     try:
         data_json = r.json()
-    except:  # noqa: E722
+    except Exception:
         return pd.DataFrame()
     temp_df = pd.DataFrame(data_json["o_curinstrument"]).iloc[:-1, :]
     temp_df = temp_df[temp_df["DELIVERYMONTH"] != "小计"]
@@ -301,7 +303,7 @@ def get_ine_daily(date: str = "20241129") -> pd.DataFrame:
         result_df["symbol"] = (
             temp_df["PRODUCTGROUPID"].str.upper().str.strip() + temp_df["DELIVERYMONTH"]
         )
-    except:  # noqa: E722
+    except Exception:
         result_df["symbol"] = (
             temp_df["PRODUCTID"]
             .str.upper()
@@ -319,13 +321,13 @@ def get_ine_daily(date: str = "20241129") -> pd.DataFrame:
     result_df["open_interest"] = temp_df["OPENINTEREST"]
     try:
         result_df["turnover"] = temp_df["TURNOVER"]
-    except:  # noqa: E722
+    except Exception:
         result_df["turnover"] = 0
     result_df["settle"] = temp_df["SETTLEMENTPRICE"]
     result_df["pre_settle"] = temp_df["PRESETTLEMENTPRICE"]
     try:
         result_df["variety"] = temp_df["PRODUCTGROUPID"].str.upper().str.strip()
-    except:  # noqa: E722
+    except Exception:
         result_df["variety"] = (
             temp_df["PRODUCTID"]
             .str.upper()
@@ -338,11 +340,11 @@ def get_ine_daily(date: str = "20241129") -> pd.DataFrame:
     return result_df
 
 
-def get_czce_daily(date: str = "20050525") -> pd.DataFrame:
+def futures_daily_czce(date: str = "20261113") -> pd.DataFrame:
     """
     郑州商品交易所-日频率-量价数据
     http://www.czce.com.cn/cn/jysj/mrhq/H770301index_1.htm
-    :param date: 日期 format：YYYY-MM-DD 或 YYYYMMDD 或 datetime.date 对象，默认为当前交易日; 日期需要大于 20100824
+    :param date: 日期 format: YYYY-MM-DD 或 YYYYMMDD 或 datetime.date 对象，默认为当前交易日；日期需要大于 20100824
     :type date: str or datetime.date
     :return: 郑州商品交易所-日频率-量价数据
     :rtype: pandas.DataFrame
@@ -366,17 +368,17 @@ def get_czce_daily(date: str = "20050525") -> pd.DataFrame:
         listed_columns = cons.CZCE_COLUMNS
         output_columns = cons.OUTPUT_COLUMNS
         try:
-            r = requests.get(url, headers=headers)
+            r = http.get(url, headers=headers)
+            # 不调用 raise_for_status 时下面的 except 永远不会触发
+            r.raise_for_status()
             if datetime.date(2015, 11, 12) <= day <= datetime.date(2017, 12, 27):
                 html = str(r.content, encoding="gbk")
             else:
                 html = r.text
         except requests.exceptions.HTTPError as reason:
             if reason.response.status_code != 404:
-                print(
-                    cons.CZCE_DAILY_URL_3
-                    % (day.strftime("%Y"), day.strftime("%Y%m%d")),
-                    reason,
+                warnings.warn(
+                    f"{cons.CZCE_DAILY_URL_3 % (day.strftime('%Y'), day.strftime('%Y%m%d'))} {reason}"
                 )
             return pd.DataFrame()
         if html.find("您的访问出错了") >= 0 or html.find("无期权每日行情交易记录") >= 0:
@@ -450,11 +452,11 @@ def get_czce_daily(date: str = "20050525") -> pd.DataFrame:
         return _futures_daily_czce_df
 
 
-def get_shfe_daily(date: str = "20220415") -> pd.DataFrame:
+def futures_daily_shfe(date: str = "20261113") -> pd.DataFrame:
     """
     上海期货交易所-日频率-量价数据
     https://tsite.shfe.com.cn/statements/dataview.html?paramid=kx
-    :param date: 日期 format：YYYY-MM-DD 或 YYYYMMDD 或 datetime.date对象, 默认为当前交易日
+    :param date: 日期 format: YYYY-MM-DD 或 YYYYMMDD 或 datetime.date对象，默认为当前交易日
     :type date: str or datetime.date
     :return: 上海期货交易所-日频率-量价数据
     :rtype: pandas.DataFrame or None
@@ -477,17 +479,16 @@ def get_shfe_daily(date: str = "20220415") -> pd.DataFrame:
     if day.strftime("%Y%m%d") not in calendar:
         # warnings.warn("%s非交易日" % day.strftime("%Y%m%d"))
         return pd.DataFrame()
+    url = cons.SHFE_DAILY_URL_20250630 % day.strftime("%Y%m%d")
     try:
-        json_data = json.loads(
-            requests_link(
-                cons.SHFE_DAILY_URL_20250630 % (day.strftime("%Y%m%d")),
-                headers=cons.shfe_headers,
-            ).text
-        )
+        r = requests_link(url, headers=cons.shfe_headers)
+        r.raise_for_status()
     except requests.HTTPError as reason:
-        if reason.response != 404:
-            print(cons.SHFE_DAILY_URL_20250630 % (day.strftime("%Y%m%d")), reason)
+        # 没有数据的日期返回 404，静默返回空表；其他错误状态码给出警告
+        if reason.response.status_code != 404:
+            warnings.warn(f"{url} {reason}")
         return pd.DataFrame()
+    json_data = json.loads(r.text)
 
     if len(json_data["o_curinstrument"]) == 0:
         return pd.DataFrame()
@@ -517,18 +518,18 @@ def get_shfe_daily(date: str = "20220415") -> pd.DataFrame:
         df["turnover"] = df["TURNOVER"].apply(lambda x: 0 if x == "" else x)
     except KeyError:
         df["turnover"] = np.nan
-    df.rename(columns=cons.SHFE_COLUMNS, inplace=True)
+    df = df.rename(columns=cons.SHFE_COLUMNS)
     df = df[~df["symbol"].str.contains("efp")]
     df = df[cons.OUTPUT_COLUMNS]
-    df.reset_index(inplace=True)
+    df = df.reset_index(drop=True)
     return df
 
 
-def get_dce_daily(date: str = "20251027") -> pd.DataFrame:
+def futures_daily_dce(date: str = "20251027") -> pd.DataFrame:
     """
     大连商品交易所日交易数据
     http://www.dce.com.cn/dalianshangpin/xqsj/tjsj26/rtj/rxq/index.html
-    :param date: 交易日, e.g., 20200416
+    :param date: 交易日，e.g., 20200416
     :type date: str
     :return: 具体交易日的个品种行情数据
     :rtype: pandas.DataFrame
@@ -547,10 +548,10 @@ def get_dce_daily(date: str = "20251027") -> pd.DataFrame:
         "tradeType": "1",
         "varietyId": "all",
     }
-    r = requests.post(url, json=payload)
+    r = http.post(url, json=payload)
     data_json = r.json()
     temp_df = pd.DataFrame(data_json["data"])
-    temp_df.rename(
+    temp_df = temp_df.rename(
         columns={
             "variety": "品种名称",
             "contractId": "合约",
@@ -567,7 +568,6 @@ def get_dce_daily(date: str = "20251027") -> pd.DataFrame:
             "diffI": "持仓量变化",
             "turnover": "成交额",
         },
-        inplace=True,
     )
     temp_df = temp_df[~temp_df["品种名称"].str.contains("小计")]
     temp_df = temp_df[~temp_df["品种名称"].str.contains("总计")]
@@ -630,40 +630,40 @@ def get_dce_daily(date: str = "20251027") -> pd.DataFrame:
             "pre_settle": "float",
         }
     )
-    temp_df.reset_index(inplace=True, drop=True)
+    temp_df = temp_df.reset_index(drop=True)
     return temp_df
 
 
-def get_futures_daily(
-    start_date: str = "20220208",
-    end_date: str = "20220208",
+def futures_daily(
+    start_date: str = "20261113",
+    end_date: str = "20261113",
     market: str = "CFFEX",
 ) -> pd.DataFrame:
     """
     交易所日交易数据
-    :param start_date: 开始日期 format：YYYY-MM-DD 或 YYYYMMDD 或 datetime.date对象 为空时为当天
+    :param start_date: 开始日期 format: YYYY-MM-DD 或 YYYYMMDD 或 datetime.date对象 为空时为当天
     :type start_date: str
-    :param end_date: 结束数据 format：YYYY-MM-DD 或 YYYYMMDD 或 datetime.date对象 为空时为当天
+    :param end_date: 结束数据 format: YYYY-MM-DD 或 YYYYMMDD 或 datetime.date对象 为空时为当天
     :type end_date: str
-    :param market: 'CFFEX' 中金所, 'CZCE' 郑商所,  'SHFE' 上期所, 'DCE' 大商所 之一, 'INE' 上海国际能源交易中心, "GFEX" 广州期货交易所。默认为中金所
+    :param market: 'CFFEX' 中金所，'CZCE' 郑商所，'SHFE' 上期所，'DCE' 大商所 之一，'INE' 上海国际能源交易中心，"GFEX" 广州期货交易所。默认为中金所
     :type market: str
     :return: 交易所日交易数据
     :rtype: pandas.DataFrame
     """
     if market.upper() == "CFFEX":
-        f = get_cffex_daily
+        f = futures_daily_cffex
     elif market.upper() == "CZCE":
-        f = get_czce_daily
+        f = futures_daily_czce
     elif market.upper() == "SHFE":
-        f = get_shfe_daily
+        f = futures_daily_shfe
     elif market.upper() == "DCE":
-        f = get_dce_daily
+        f = futures_daily_dce
     elif market.upper() == "INE":
-        f = get_ine_daily
+        f = futures_daily_ine
     elif market.upper() == "GFEX":
-        f = get_gfex_daily
+        f = futures_daily_gfex
     else:
-        print("Invalid Market Symbol")
+        warnings.warn("Invalid Market Symbol")
         return pd.DataFrame()
 
     start_date = (
@@ -704,13 +704,13 @@ def futures_hist_daily_cffex(date: str = "20260403") -> pd.DataFrame:
     :rtype: pandas.DataFrame
     """
     url = f"http://www.cffex.com.cn/sj/hqsj/rtj/{date[:6]}/{date[6:]}/{date}_1.csv"
-    data_df = pd.read_csv(url, encoding="gbk")
+    data_df = pd.read_csv(http.get_buffer(url), encoding="gbk")
     data_df = data_df[data_df["合约代码"] != "小计"]
     data_df = data_df[data_df["合约代码"] != "合计"]
     data_df = data_df[~data_df["合约代码"].str.contains("IO")]
     data_df = data_df[~data_df["合约代码"].str.contains("MO")]
     data_df = data_df[~data_df["合约代码"].str.contains("HO")]
-    data_df.reset_index(inplace=True, drop=True)
+    data_df = data_df.reset_index(drop=True)
     data_df["合约代码"] = data_df["合约代码"].str.strip()
     symbol_list = data_df["合约代码"].to_list()
     variety_list = [re.compile(r"[a-zA-Z_]+").findall(item)[0] for item in symbol_list]
@@ -752,28 +752,28 @@ def futures_hist_daily_cffex(date: str = "20260403") -> pd.DataFrame:
 
 
 if __name__ == "__main__":
-    get_futures_daily_df = get_futures_daily(
+    futures_daily_df = futures_daily(
         start_date="20250708", end_date="20250708", market="DCE"
     )
-    print(get_futures_daily_df)
+    print(futures_daily_df)
 
-    get_dce_daily_df = get_dce_daily(date="20251029")
-    print(get_dce_daily_df)
+    futures_daily_dce_df = futures_daily_dce(date="20251029")
+    print(futures_daily_dce_df)
 
-    get_cffex_daily_df = get_cffex_daily(date="20260401")
-    print(get_cffex_daily_df)
+    futures_daily_cffex_df = futures_daily_cffex(date="20260401")
+    print(futures_daily_cffex_df)
 
-    get_ine_daily_df = get_ine_daily(date="20230818")
-    print(get_ine_daily_df)
+    futures_daily_ine_df = futures_daily_ine(date="20230818")
+    print(futures_daily_ine_df)
 
-    get_czce_daily_df = get_czce_daily(date="20210513")
-    print(get_czce_daily_df)
+    futures_daily_czce_df = futures_daily_czce(date="20210513")
+    print(futures_daily_czce_df)
 
-    get_shfe_daily_df = get_shfe_daily(date="20250630")
-    print(get_shfe_daily_df)
+    futures_daily_shfe_df = futures_daily_shfe(date="20250630")
+    print(futures_daily_shfe_df)
 
-    get_gfex_daily_df = get_gfex_daily(date="20221228")
-    print(get_gfex_daily_df)
+    futures_daily_gfex_df = futures_daily_gfex(date="20221228")
+    print(futures_daily_gfex_df)
 
     futures_hist_daily_cffex_df = futures_hist_daily_cffex(date="20260302")
     print(futures_hist_daily_cffex_df)

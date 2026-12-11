@@ -1,14 +1,15 @@
-## [AKShare](https://github.com/akfamily/akshare) 外汇数据
+# 外汇数据
 
-### 实时行情数据
+(fx_realtime_em)=
+## 实时行情数据
 
-接口: forex_spot_em
+接口：fx_realtime_em
 
-目标地址: https://quote.eastmoney.com/center/gridlist.html#forex_all
+目标地址：https://quote.eastmoney.com/center/gridlist.html#forex_all
 
-描述: 东方财富网-行情中心-外汇市场-所有汇率-实时行情数据
+描述：东方财富网-行情中心-外汇市场-所有汇率-实时行情数据
 
-限量: 单次返回所有实时行情数据
+限量：单次返回所有实时行情数据
 
 输入参数
 
@@ -21,7 +22,7 @@
 | 名称  | 类型      | 描述 |
 |-----|---------|----|
 | 序号  | int64   | -  |
-| 代码  | object  | -  |
+| 代码  | str     | -  |
 | 名称  | object  | -  |
 | 最新价 | float64 | -  |
 | 涨跌额 | float64 | -  |
@@ -36,8 +37,8 @@
 ```python
 import akshare as ak
 
-forex_spot_em_df = ak.forex_spot_em()
-print(forex_spot_em_df)
+fx_realtime_em_df = ak.fx_realtime_em()
+print(fx_realtime_em_df)
 ```
 
 数据示例
@@ -58,28 +59,29 @@ print(forex_spot_em_df)
 [190 rows x 10 columns]
 ```
 
-### 历史行情数据
+(fx_hist_em)=
+## 历史行情数据
 
-接口: forex_hist_em
+接口：fx_hist_em
 
-目标地址: https://quote.eastmoney.com/cnyrate/EURCNYC.html
+目标地址：https://quote.eastmoney.com/cnyrate/EURCNYC.html
 
-描述: 东方财富网-行情中心-外汇市场-所有汇率-历史行情数据
+描述：东方财富网-行情中心-外汇市场-所有汇率-历史行情数据
 
-限量: 单次返回指定 symbol 的历史行情数据
+限量：单次返回指定 symbol 的历史行情数据
 
 输入参数
 
 | 名称     | 类型  | 描述                                                                |
 |--------|-----|-------------------------------------------------------------------|
-| symbol | str | symbol="USDCNH"; 品种代码；可以通过 ak.forex_spot_em() 来获取所有可获取历史行情数据的品种代码 |
+| symbol | str | symbol="USDCNH"；品种代码；可以通过 ak.fx_realtime_em() 来获取所有可获取历史行情数据的品种代码 |
 
 输出参数
 
 | 名称  | 类型      | 描述 |
 |-----|---------|----|
 | 序号  | int64   | -  |
-| 代码  | object  | -  |
+| 代码  | str     | -  |
 | 名称  | object  | -  |
 | 最新价 | float64 | -  |
 | 涨跌额 | float64 | -  |
@@ -94,8 +96,8 @@ print(forex_spot_em_df)
 ```python
 import akshare as ak
 
-forex_hist_em_df = ak.forex_hist_em(symbol="USDCNH")
-print(forex_hist_em_df)
+fx_hist_em_df = ak.fx_hist_em(symbol="USDCNH")
+print(fx_hist_em_df)
 ```
 
 数据示例
@@ -116,41 +118,43 @@ print(forex_hist_em_df)
 [3781 rows x 8 columns]
 ```
 
-### 人民币牌价数据
+(fx_boc_rate_sina)=
+## 人民币牌价数据
 
-接口: currency_boc_sina
+接口：fx_boc_rate_sina
 
-目标地址: https://biz.finance.sina.com.cn/forex/forex.php?startdate=2012-01-01&enddate=2021-06-14&money_code=EUR&type=0
+目标地址：https://biz.finance.sina.com.cn/forex/forex.php?startdate=2012-01-01&enddate=2021-06-14&money_code=EUR&type=0
 
-描述: 新浪财经-中行人民币牌价历史数据
+描述：新浪财经-中行人民币牌价历史数据
 
-限量: 单次返回指定日期的所有历史数据
+限量：单次返回指定日期的所有历史数据
 
 输入参数
 
 | 名称         | 类型  | 描述                                                                                                                                                   |
 |------------|-----|------------------------------------------------------------------------------------------------------------------------------------------------------|
 | symbol     | str | symbol="美元"; choice of {'美元', '英镑', '欧元', '澳门元', '泰国铢', '菲律宾比索', '港币', '瑞士法郎', '新加坡元', '瑞典克朗', '丹麦克朗', '挪威克朗', '日元', '加拿大元', '澳大利亚元', '新西兰元', '韩国元'} |
-| start_date | str | start_date="20230304"; 开始日期和结束日期之间的间隔要超过 6 个月                                                                                                        |
-| end_date   | str | end_date="20231110"; 开始日期和结束日期之间的间隔要超过 6 个月                                                                                                          |
+| start_date | str | start_date="20230304"；开始日期和结束日期之间的间隔要超过 6 个月                                                                                                        |
+| end_date   | str | end_date="20231110"；开始日期和结束日期之间的间隔要超过 6 个月                                                                                                          |
 
 输出参数
 
-| 名称        | 类型      | 描述      |
-|-----------|---------|---------|
-| 日期        | object  | -       |
-| 中行汇买价     | float64 | 注意单位: 元 |
-| 中行钞买价     | float64 | 注意单位: 元 |
-| 中行钞卖价/汇卖价 | float64 | 注意单位: 元 |
-| 央行中间价     | float64 | 注意单位: 元 |
+| 名称              | 类型    | 描述         |
+|-------------------|---------|--------------|
+| 日期              | object  | -            |
+| 中行汇买价        | float64 | 注意单位：元 |
+| 中行钞买价        | float64 | 注意单位：元 |
+| 中行钞卖价/汇卖价 | float64 | 注意单位：元 |
+| 央行中间价        | float64 | 注意单位：元 |
+| 中行折算价        | float64 | -            |
 
 接口示例
 
 ```python
 import akshare as ak
 
-currency_boc_sina_df = ak.currency_boc_sina(symbol="美元", start_date="20230304", end_date="20231110")
-print(currency_boc_sina_df)
+fx_boc_rate_sina_df = ak.fx_boc_rate_sina(symbol="美元", start_date="20230304", end_date="20231110")
+print(fx_boc_rate_sina_df)
 ```
 
 数据示例
@@ -171,15 +175,16 @@ print(currency_boc_sina_df)
 [180 rows x 5 columns]
 ```
 
-### 人民币汇率中间价
+(fx_central_parity_safe)=
+## 人民币汇率中间价
 
-接口: currency_boc_safe
+接口：fx_central_parity_safe
 
-目标地址: https://www.safe.gov.cn/safe/rmbhlzjj/index.html
+目标地址：https://www.safe.gov.cn/safe/rmbhlzjj/index.html
 
-描述: 外汇管理局-人民币汇率中间价
+描述：外汇管理局-人民币汇率中间价
 
-限量: 单次返回所有历史数据
+限量：单次返回所有历史数据
 
 输入参数
 
@@ -189,33 +194,34 @@ print(currency_boc_sina_df)
 
 输出参数
 
-| 名称   | 类型      | 描述  |
-|------|---------|-----|
-| 日期   | object  | -   |
-| 美元   | float64 | -   |
-| 欧元   | float64 | -   |
-| 日元   | float64 | -   |
-| 港元   | float64 | -   |
-| 英镑   | float64 | -   |
-| 林吉特  | float64 | -   |
-| 卢布   | float64 | -   |
-| 澳元   | float64 | -   |
-| 加元   | float64 | -   |
-| 新西兰元 | float64 | -   |
-| 新加坡元 | float64 | -   |
-| 瑞士法郎 | float64 | -   |
-| 兰特   | float64 | -   |
-| 韩元   | float64 | -   |
-| 迪拉姆  | float64 | -   |
-| 里亚尔  | float64 | -   |
-| 福林   | float64 | -   |
-| 兹罗提  | float64 | -   |
-| 丹麦克朗 | float64 | -   |
-| 瑞典克朗 | float64 | -   |
-| 挪威克朗 | float64 | -   |
-| 里拉   | float64 | -   |
-| 比索   | float64 | -   |
-| 泰铢   | float64 | -   |
+| 名称     | 类型    | 描述 |
+|----------|---------|------|
+| 日期     | object  | -    |
+| 美元     | float64 | -    |
+| 欧元     | float64 | -    |
+| 日元     | float64 | -    |
+| 港元     | float64 | -    |
+| 英镑     | float64 | -    |
+| 澳元     | float64 | -    |
+| 新西兰元 | float64 | -    |
+| 新加坡元 | float64 | -    |
+| 瑞士法郎 | float64 | -    |
+| 加元     | float64 | -    |
+| 澳门元   | float64 | -    |
+| 林吉特   | float64 | -    |
+| 卢布     | float64 | -    |
+| 兰特     | float64 | -    |
+| 韩元     | float64 | -    |
+| 迪拉姆   | float64 | -    |
+| 里亚尔   | float64 | -    |
+| 福林     | float64 | -    |
+| 兹罗提   | float64 | -    |
+| 丹麦克朗 | float64 | -    |
+| 瑞典克朗 | float64 | -    |
+| 挪威克朗 | float64 | -    |
+| 里拉     | float64 | -    |
+| 比索     | float64 | -    |
+| 泰铢     | float64 | -    |
 
 P.S. 人民币对马来西亚林吉特、俄罗斯卢布、南非兰特、韩元、阿联酋迪拉姆、沙特里亚尔、匈牙利福林、波兰兹罗提、丹麦克朗、瑞典克朗、挪威克朗、土耳其里拉、墨西哥比索、泰铢汇率中间价采取间接标价法，即100人民币折合多少外币。人民币对其它10种货币汇率中间价仍采取直接标价法，即100外币折合多少人民币。
 
@@ -224,8 +230,8 @@ P.S. 人民币对马来西亚林吉特、俄罗斯卢布、南非兰特、韩元
 ```python
 import akshare as ak
 
-currency_boc_safe_df = ak.currency_boc_safe()
-print(currency_boc_safe_df)
+fx_central_parity_safe_df = ak.fx_central_parity_safe()
+print(fx_central_parity_safe_df)
 ```
 
 数据示例
@@ -246,15 +252,16 @@ print(currency_boc_safe_df)
 [7323 rows x 25 columns]
 ```
 
-### 人民币外汇即期报价
+(fx_spot_quote)=
+## 人民币外汇即期报价
 
-接口: fx_spot_quote
+接口：fx_spot_quote
 
-目标地址: http://www.chinamoney.com.cn/chinese/mkdatapfx/
+目标地址：http://www.chinamoney.com.cn/chinese/mkdatapfx/
 
-描述: 人民币外汇即期报价
+描述：人民币外汇即期报价
 
-限量: 单次返回实时行情数据
+限量：单次返回实时行情数据
 
 输入参数
 
@@ -264,15 +271,15 @@ print(currency_boc_safe_df)
 
 输出参数
 
-人民币外汇即期报价
-
 | 名称  | 类型      | 描述  |
 |-----|---------|-----|
-| 货币对 | object  |     |
+| 货币对 | str     |     |
 | 买报价 | float64 |     |
 | 卖报价 | float64 |     |
 
-**注：本行情为询价报价行情(美元为ODM), 实时更新**
+```{note}
+本行情为询价报价行情（美元为 ODM），实时更新。
+```
 
 接口示例
 ```python
@@ -312,15 +319,16 @@ print(fx_spot_quote_df)
 23     CNY/THB    5.24800    5.25000
 ```
 
-### 人民币外汇远掉报价
+(fx_swap_quote)=
+## 人民币外汇远掉报价
 
-接口: fx_swap_quote
+接口：fx_swap_quote
 
-目标地址: http://www.chinamoney.com.cn/chinese/mkdatapfx/
+目标地址：http://www.chinamoney.com.cn/chinese/mkdatapfx/
 
-描述: 人民币外汇远掉报价
+描述：人民币外汇远掉报价
 
-限量: 单次返回实时行情数据
+限量：单次返回实时行情数据
 
 输入参数
 
@@ -330,19 +338,19 @@ print(fx_spot_quote_df)
 
 输出参数
 
-人民币外汇远掉报价
-
 | 名称  | 类型     | 描述                  |
 |-----|--------|---------------------|
-| 货币对 | object | e.g., "USD/CNY"     |
-| 1周  | object | e.g., "11.50/12.00" |
-| 1月  | object |                     |
-| 3月  | object |                     |
-| 6月  | object |                     |
-| 9月  | object |                     |
-| 1年  | object |                     |
+| 货币对 | str    | e.g., "USD/CNY"     |
+| 1周  | str    | e.g., "11.50/12.00" |
+| 1月  | str    |                     |
+| 3月  | str    |                     |
+| 6月  | str    |                     |
+| 9月  | str    |                     |
+| 1年  | str    |                     |
 
-**注：本行情为询价报价行情(美元为ODM), 实时更新**
+```{note}
+本行情为询价报价行情（美元为 ODM），实时更新。
+```
 
 接口示例
 
@@ -383,15 +391,16 @@ print(fx_swap_quote_df)
 23     CNY/THB  -68.44/-43.00  ...    -514.60/-436.28    -675.05/-534.00
 ```
 
-### 外汇掉期 C-Swap 定盘曲线
+(fx_c_swap_cm)=
+## 外汇掉期 C-Swap 定盘曲线
 
-接口: fx_c_swap_cm
+接口：fx_c_swap_cm
 
-目标地址: https://www.chinamoney.org.cn/chinese/bkcurvfsw
+目标地址：https://www.chinamoney.com.cn/chinese/bkcurvfsw
 
-描述: 中国外汇交易中心暨全国银行间同业拆借中心-基准-外汇市场-外汇掉期曲线-外汇掉期 C-Swap 定盘曲线
+描述：中国外汇交易中心暨全国银行间同业拆借中心-基准-外汇市场-外汇掉期曲线-外汇掉期 C-Swap 定盘曲线
 
-限量: 单次返回所有行情数据
+限量：单次返回所有行情数据
 
 输入参数
 
@@ -403,10 +412,10 @@ print(fx_swap_quote_df)
 
 | 名称        | 类型      | 描述 |
 |-----------|---------|----|
-| 日期时间      | object  | -  |
-| 期限品种      | object  | -  |
+| 日期时间      | str     | -  |
+| 期限品种      | str     | -  |
 | 掉期点(Pips) | float64 | -  |
-| 掉期点数据源    | object  |    |
+| 掉期点数据源    | str     |    |
 | 全价汇率      | float64 |    |
 
 接口示例
@@ -436,15 +445,16 @@ print(fx_c_swap_cm_df)
 11  2025-09-26 16:30:00.0   1Y   -1337.01   报价数据  7.0017
 ```
 
-### 外币对即期报价
+(fx_pair_quote)=
+## 外币对即期报价
 
-接口: fx_pair_quote
+接口：fx_pair_quote
 
-目标地址: http://www.chinamoney.com.cn/chinese/mkdatapfx/
+目标地址：http://www.chinamoney.com.cn/chinese/mkdatapfx/
 
-描述: 外币对即期报价
+描述：外币对即期报价
 
-限量: 单次返回当前时点最近更新的即时数据
+限量：单次返回当前时点最近更新的即时数据
 
 输入参数
 
@@ -456,11 +466,13 @@ print(fx_c_swap_cm_df)
 
 | 名称  | 类型      | 描述              |
 |-----|---------|-----------------|
-| 货币对 | object  | e.g., "AUD/USD" |
+| 货币对 | str     | e.g., "AUD/USD" |
 | 买报价 | float64 | e.g., "0.68460" |
 | 卖报价 | float64 | e.g., "0.68461" |
 
-**注：本行情为询价报价行情(美元为ODM), 实时更新**
+```{note}
+本行情为询价报价行情（美元为 ODM），实时更新。
+```
 
 接口示例
 
@@ -488,142 +500,156 @@ print(fx_pair_quote_df)
 10  EUR/GBP    0.86308    0.86308
 ```
 
-### 指定币种的所有货币对
+(fx_pair_map_investing)=
+## 指定币种的所有货币对
 
-接口: currency_pair_map
+接口：fx_pair_map_investing
 
-目标地址: https://cn.investing.com/currencies/cny-jmd
+目标地址：https://cn.investing.com/currencies/cny-jmd
 
-描述: 指定币种的所有能够获取到的货币对信息，历史数据可以调用 **ak.currency_history()** 获取
+描述：指定币种的所有能够获取到的货币对信息
 
-限量: 单次返回指定币种的所有能获取数据的货币对
+限量：单次返回指定币种的所有能获取数据的货币对；英为财情在中国大陆通常无法直接访问，需先用 ak.set_proxies() 设置代理
 
 输入参数
 
 | 名称     | 类型  | 描述                                                                                       |
 |--------|-----|------------------------------------------------------------------------------------------|
-| symbol | str | symbol="人民币"; 此处提供中文的币种名称, 可以访问[网页](https://cn.investing.com/currencies/cny-jmd) 的页面下方查看 |
+| symbol | str | symbol="人民币"；此处提供中文的币种名称，可以访问[网页](https://cn.investing.com/currencies/cny-jmd) 的页面下方查看 |
 
 输出参数
 
 | 名称   | 类型      | 描述      |
 |------|---------|---------|
-| name | object  | 货币对中文简称 |
-| code | float64 | 货币对代码   |
+| name | str     | 货币对中文简称 |
+| code | str     | 货币对代码   |
 
 接口示例
 
 ```python
 import akshare as ak
 
-currency_pair_map_df = ak.currency_pair_map(symbol="人民币")
-print(currency_pair_map_df)
+fx_pair_map_investing_df = ak.fx_pair_map_investing(symbol="人民币")
+print(fx_pair_map_investing_df)
 ```
 
 数据示例
 
 ```
-         name     code
+          name     code
 0     人民币-丹麦克朗  cny-dkk
 1     丹麦克朗-人民币  dkk-cny
 2     人民币-瑞士法郎  cny-chf
 3     瑞士法郎-人民币  chf-cny
 4     人民币-捷克克朗  cny-czk
 ..         ...      ...
-85   人民币-澳大利亚元  cny-aud
-86   澳大利亚元-人民币  aud-cny
-87    人民币-新西兰元  cny-nzd
-88    新西兰元-人民币  nzd-cny
-89  人民币-巴拿马巴波亚  cny-pab
-[90 rows x 2 columns]
+87   人民币-澳大利亚元  cny-aud
+88   澳大利亚元-人民币  aud-cny
+89    人民币-新西兰元  cny-nzd
+90    新西兰元-人民币  nzd-cny
+91  人民币-巴拿马巴波亚  cny-pab
+[92 rows x 2 columns]
 ```
 
-### 货币对-投机情绪报告
+(fx_sentiment_js)=
+## 货币对-投机情绪报告
 
-接口: macro_fx_sentiment
+接口：fx_sentiment_js
 
-目标地址: https://datacenter.jin10.com/reportType/dc_ssi_trends
+目标地址：https://datacenter.jin10.com/reportType/dc_ssi_trends
 
-描述: 货币对-投机情绪报告
+描述：金十数据-投机情绪报告，各品种的多头仓位占比，每 10 分钟一条
 
-限量: 单次返回指定日期所有品种的数据(所指定的日期必须在当前交易日之前的30个交易日内)
+限量：单次返回指定日期区间内所有品种的数据；只能查询最近一个月，超出范围时抛出 InvalidParameterError
 
 输入参数
 
-| 名称         | 类型  | 描述                                                |
-|------------|-----|---------------------------------------------------|
-| start_date | str | start_date="2020-04-07"; 所指定的日期必须在当前交易日之前的30个交易日内 |
-| end_date   | str | end_date="2020-04-07"; 与 start_date 一致            |
+| 名称         | 类型  | 描述                                       |
+|------------|-----|------------------------------------------|
+| start_date | str | start_date="20261112"；开始日期，只能查询最近一个月，默认为当天 |
+| end_date   | str | end_date="20261112"；结束日期，默认为当天            |
 
 输出参数
 
-| 名称     | 类型      | 描述     |
-|--------|---------|--------|
-| date   | object  | 间隔10分钟 |
-| AUDJPY | float64 | -      |
-| AUDUSD | float64 | -      |
-| EURAUD | float64 | -      |
-| EURJPY | float64 | -      |
-| EURUSD | float64 | -      |
-| GBPJPY | float64 | -      |
-| GBPUSD | float64 | -      |
-| NZDUSD | float64 | -      |
-| USDCAD | float64 | -      |
-| USDCHF | float64 | -      |
-| USDJPY | float64 | -      |
-| USDX   | float64 | -      |
-| XAUUSD | float64 | -      |
+| 名称     | 类型      | 描述             |
+|--------|---------|----------------|
+| date   | str     | 时间，间隔 10 分钟     |
+| BTCUSD | float64 | 多头仓位占比，单位：%  |
+| ETHUSD | float64 | 多头仓位占比，单位：%  |
+| AUDJPY | float64 | 多头仓位占比，单位：%  |
+| AUDUSD | float64 | 多头仓位占比，单位：%  |
+| XBRUSD | float64 | 多头仓位占比，单位：%  |
+| GER40  | float64 | 多头仓位占比，单位：%  |
+| EURAUD | float64 | 多头仓位占比，单位：%  |
+| EURGBP | float64 | 多头仓位占比，单位：%  |
+| EURJPY | float64 | 多头仓位占比，单位：%  |
+| EURUSD | float64 | 多头仓位占比，单位：%  |
+| GBPJPY | float64 | 多头仓位占比，单位：%  |
+| GBPUSD | float64 | 多头仓位占比，单位：%  |
+| NAS100 | float64 | 多头仓位占比，单位：%  |
+| NZDUSD | float64 | 多头仓位占比，单位：%  |
+| SP500  | float64 | 多头仓位占比，单位：%  |
+| USDCAD | float64 | 多头仓位占比，单位：%  |
+| USDCHF | float64 | 多头仓位占比，单位：%  |
+| USDJPY | float64 | 多头仓位占比，单位：%  |
+| XTIUSD | float64 | 多头仓位占比，单位：%  |
+| XAGUSD | float64 | 多头仓位占比，单位：%  |
+| XAUUSD | float64 | 多头仓位占比，单位：%  |
+| US30   | float64 | 多头仓位占比，单位：%  |
+| GBPCHF | float64 | 多头仓位占比，单位：%  |
+| EURCHF | float64 | 多头仓位占比，单位：%  |
+| USDX   | float64 | 多头仓位占比，单位：%  |
 
 接口示例
 
 ```python
 import akshare as ak
-from datetime import datetime
 
-test_date = datetime.now().date().isoformat().replace("-", "")
-macro_fx_sentiment_df = ak.macro_fx_sentiment(start_date=test_date, end_date=test_date)
-print(macro_fx_sentiment_df)
+fx_sentiment_js_df = ak.fx_sentiment_js(start_date="20261112", end_date="20261112")
+print(fx_sentiment_js_df)
 ```
 
 数据示例
 
 ```
-                 date  AUDJPY  AUDUSD  EURAUD  ...  USDCHF  USDJPY   USDX  XAUUSD
-0    2022-10-11 00:00   52.45   72.53   44.73  ...   39.59   33.90  37.00   72.38
-1    2022-10-11 00:10   52.46   72.47   44.85  ...   39.10   33.78  36.49   72.43
-2    2022-10-11 00:20   52.48   72.23   45.37  ...   39.10   33.88  36.48   72.75
-3    2022-10-11 00:30   52.38   72.34   44.71  ...   38.90   33.73  36.34   72.83
-4    2022-10-11 00:40   52.31   72.48   44.44  ...   38.80   33.61  36.23   72.82
-..                ...     ...     ...     ...  ...     ...     ...    ...     ...
-962  2022-10-17 19:30   54.86   68.14   36.53  ...   42.80   30.48  39.77   60.45
-963  2022-10-17 19:40   54.43   67.81   37.01  ...   43.54   30.83  39.82   60.73
-964  2022-10-17 19:50   54.39   68.46   36.92  ...   43.38   30.75  39.72   60.77
-965  2022-10-17 20:00   54.10   68.05   38.01  ...   44.05   30.88  39.49   61.36
-966  2022-10-17 20:10   55.51   67.39   36.80  ...   42.82   30.95  39.78   59.70
+                 date  BTCUSD  ETHUSD  ...  GBPCHF  EURCHF   USDX
+0    2026-11-12 00:00   72.67   82.75  ...   47.09   66.68  28.60
+1    2026-11-12 00:10   72.67   82.75  ...   47.09   66.98  28.50
+2    2026-11-12 00:20   72.90   82.76  ...   47.15   66.70  28.28
+3    2026-11-12 00:30   72.91   82.76  ...   47.21   66.66  28.22
+4    2026-11-12 00:40   72.90   82.77  ...   46.69   67.07  28.14
+..                ...     ...     ...  ...     ...     ...    ...
+138  2026-11-12 23:10   73.07   81.78  ...   48.89   67.83  27.51
+139  2026-11-12 23:20   73.07   81.78  ...   49.07   67.43  27.45
+140  2026-11-12 23:30   73.07   81.78  ...   48.95   67.65  27.27
+141  2026-11-12 23:40   73.46   82.26  ...   49.06   67.29  26.91
+142  2026-11-12 23:50   73.46   82.26  ...   48.98   67.43  26.81
+[143 rows x 26 columns]
 ```
 
-### 外汇行情报价
+(fx_quote_baidu)=
+## 外汇行情报价
 
-接口: fx_quote_baidu
+接口：fx_quote_baidu
 
-目标地址: https://gushitong.baidu.com/top/foreign-rmb
+目标地址：https://gushitong.baidu.com/top/foreign-rmb
 
-描述: 百度股市通-外汇-行情榜单
+描述：百度股市通-外汇-行情榜单；百度对该接口启用了风控校验，必须传入从浏览器复制的 acs-token，不传或 token 过期时抛出 APIError
 
-限量: 单次返回指定 symbol 当前时点的行情报价
+限量：单次返回指定 symbol 当前时点的行情报价
 
 输入参数
 
 | 名称     | 类型  | 描述                                   |
 |--------|-----|--------------------------------------|
-| symbol | str | symbol="人民币"; choice of {"人民币", 美元"} |
+| symbol | str | symbol="人民币"; choice of {"人民币"，美元"} |
 | token  | str | 目标网站复制 acs-token 后传入                 |
 
 输出参数
 
 | 名称  | 类型      | 描述  |
 |-----|---------|-----|
-| 代码  | object  | -   |
+| 代码  | str     | -   |
 | 名称  | object  | -   |
 | 最新价 | float64 | -   |
 | 涨跌额 | float64 | -   |
